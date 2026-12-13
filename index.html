@@ -1,1060 +1,1080 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-AU" class="scroll-smooth">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Grace Villarino | AI Solutions Specialist</title>
-
-<meta name="description" content="AI Solutions Specialist helping businesses leverage AI, automation and digital systems to work smarter.">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-<style>
-
-:root{
---black:#0a0a0a;
---white:#ffffff;
---off:#f5f5f3;
---gray:#8a8a8a;
---line:#dcdcd8;
-}
-
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-}
-
-html{
-scroll-behavior:smooth;
-}
-
-body{
-font-family:'Inter',sans-serif;
-font-weight:300;
-line-height:1.7;
-color:var(--black);
-background:var(--white);
-overflow-x:hidden;
-}
-
-.container{
-max-width:1240px;
-margin:auto;
-padding:0 40px;
-}
-
-section{
-padding:130px 0;
-}
-
-h1,h2,h3{
-font-family:'Bebas Neue',sans-serif;
-font-weight:400;
-letter-spacing:.5px;
-line-height:.95;
-text-transform:uppercase;
-}
-
-h1{
-font-size:clamp(3.5rem,8vw,8rem);
-}
-
-h2{
-font-size:clamp(2.6rem,5vw,4.2rem);
-margin-bottom:30px;
-}
-
-p{
-margin-bottom:20px;
-color:#333;
-}
-
-.kicker{
-display:flex;
-align-items:center;
-gap:14px;
-font-family:'Inter',sans-serif;
-font-weight:600;
-font-size:.75rem;
-letter-spacing:3px;
-color:var(--gray);
-margin-bottom:22px;
-}
-
-.kicker::before{
-content:"";
-width:34px;
-height:1px;
-background:var(--black);
-}
-
-.kicker.on-dark{
-color:#aaa;
-}
-
-.kicker.on-dark::before{
-background:#fff;
-}
-
-.btn{
-display:inline-block;
-padding:16px 36px;
-background:transparent;
-color:var(--black);
-text-decoration:none;
-font-weight:600;
-font-size:.85rem;
-letter-spacing:1.5px;
-border:1.5px solid var(--black);
-border-radius:999px;
-transition:.3s;
-}
-
-.btn:hover{
-background:var(--black);
-color:#fff;
-}
-
-.btn-solid{
-background:var(--black);
-color:#fff;
-}
-
-.btn-solid:hover{
-background:transparent;
-color:var(--black);
-}
-
-.btn-invert{
-border-color:#fff;
-color:#fff;
-}
-
-.btn-invert:hover{
-background:#fff;
-color:var(--black);
-}
-
-/* nav */
-
-header{
-position:fixed;
-top:0;
-left:0;
-right:0;
-z-index:200;
-display:flex;
-align-items:center;
-justify-content:space-between;
-padding:26px 40px;
-background:rgba(245,245,243,.85);
-backdrop-filter:blur(10px);
-}
-
-.logo{
-font-family:'Bebas Neue',sans-serif;
-font-size:1.4rem;
-letter-spacing:2px;
-color:var(--black);
-text-decoration:none;
-}
-
-nav{
-display:flex;
-align-items:center;
-}
-
-nav ul{
-display:flex;
-list-style:none;
-gap:34px;
-}
-
-nav a{
-display:block;
-text-decoration:none;
-color:var(--black);
-font-size:.75rem;
-font-weight:600;
-letter-spacing:1.5px;
-transition:color .2s ease;
-}
-
-nav a:hover{
-color:var(--gray);
-}
-
-.nav-toggle{
-display:none;
-width:44px;
-height:44px;
-background:transparent;
-border:none;
-cursor:pointer;
-align-items:center;
-justify-content:center;
-}
-
-.nav-toggle span,
-.nav-toggle span::before,
-.nav-toggle span::after{
-content:"";
-display:block;
-width:22px;
-height:2px;
-background:var(--black);
-position:relative;
-transition:.25s;
-}
-
-.nav-toggle span::before{position:absolute;top:-7px;}
-.nav-toggle span::after{position:absolute;top:7px;}
-
-.nav-open .nav-toggle span{
-background:transparent;
-}
-
-.nav-open .nav-toggle span::before{
-top:0;
-transform:rotate(45deg);
-}
-
-.nav-open .nav-toggle span::after{
-top:0;
-transform:rotate(-45deg);
-}
-
-/* marquee */
-
-.marquee{
-background:var(--black);
-color:#fff;
-overflow:hidden;
-padding:16px 0;
-}
-
-.marquee-track{
-display:flex;
-width:max-content;
-animation:scroll 24s linear infinite;
-}
-
-.marquee-track span{
-font-family:'Bebas Neue',sans-serif;
-font-size:1.3rem;
-letter-spacing:3px;
-padding-right:50px;
-white-space:nowrap;
-}
-
-@keyframes scroll{
-from{transform:translateX(0);}
-to{transform:translateX(-50%);}
-}
-
-/* hero */
-
-.hero{
-min-height:100vh;
-display:flex;
-align-items:center;
-background:var(--off);
-padding-top:140px;
-}
-
-.hero-grid{
-display:grid;
-grid-template-columns:1.2fr .8fr;
-align-items:center;
-gap:60px;
-}
-
-.hero h1{
-margin-bottom:10px;
-}
-
-.hero-sub{
-max-width:480px;
-font-size:1.05rem;
-margin-top:20px;
-}
-
-.hero-photo{
-position:relative;
-justify-self:end;
-align-self:center;
-}
-
-.hero-photo img{
-width:100%;
-max-width:380px;
-aspect-ratio:1/1;
-object-fit:cover;
-display:block;
-border:8px solid #f5f5f3;
-border-radius:50%;
-box-shadow:0 0 0 1px var(--line);
-}
-
-/* about */
-
-.two-col{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:90px;
-align-items:start;
-}
-
-.stat-row{
-display:flex;
-gap:50px;
-margin-top:40px;
-flex-wrap:wrap;
-}
-
-.stat-row div{
-border-top:1px solid var(--line);
-padding-top:14px;
-min-width:100px;
-}
-
-.stat-num{
-font-family:'Bebas Neue',sans-serif;
-font-size:2.4rem;
-display:block;
-}
-
-.stat-label{
-font-size:.72rem;
-letter-spacing:1px;
-color:var(--gray);
-text-transform:uppercase;
-}
-
-/* services */
-
-.services{
-background:var(--black);
-color:#fff;
-}
-
-.services h2{
-color:#fff;
-}
-
-.services p{
-color:#bbb;
-}
-
-.service-list{
-list-style:none;
-margin-top:20px;
-}
-
-.service-list li{
-border-bottom:1px solid #2b2b2b;
-padding:22px 0;
-display:flex;
-justify-content:space-between;
-align-items:center;
-font-family:'Bebas Neue',sans-serif;
-font-size:1.6rem;
-letter-spacing:.5px;
-}
-
-.service-list li span{
-font-family:'Inter',sans-serif;
-font-size:.75rem;
-color:#888;
-letter-spacing:1px;
-}
-
-/* project cards (what I help with) */
-
-.projects{
-background:var(--white);
-}
-
-.project-grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-gap:1px;
-background:var(--line);
-margin-top:50px;
-border:1px solid var(--line);
-}
-
-.project-card{
-background:#fff;
-padding:40px 35px;
-text-align:left;
-position:relative;
-}
-
-.project-card .num{
-font-family:'Bebas Neue',sans-serif;
-font-size:1rem;
-color:var(--gray);
-letter-spacing:1px;
-margin-bottom:20px;
-display:block;
-}
-
-.project-card h3{
-font-size:1.8rem;
-margin-bottom:12px;
-text-transform:none;
-}
-
-/* portfolio */
-
-.portfolio{
-background:var(--off);
-overflow:hidden;
-}
-
-.portfolio-head{
-display:flex;
-justify-content:space-between;
-align-items:flex-end;
-flex-wrap:wrap;
-gap:20px;
-margin-bottom:10px;
-}
-
-.portfolio-label{
-display:inline-flex;
-align-items:center;
-gap:8px;
-font-size:.72rem;
-font-weight:600;
-letter-spacing:2px;
-padding:9px 18px;
-margin:50px 0 30px;
-border:1.5px solid var(--black);
-color:var(--black);
-}
-
-.portfolio-label.filled{
-background:var(--black);
-color:#fff;
-}
-
-.portfolio-grid{
-display:grid;
-grid-template-columns:repeat(3,minmax(0,1fr));
-gap:15px;
-}
-
-.portfolio-card{
-display:block;
-background:#fff;
-text-align:left;
-text-decoration:none;
-color:var(--black);
-position:relative;
-}
-
-.portfolio-thumb{
-position:relative;
-overflow:hidden;
-aspect-ratio:4/3;
-background:#ddd;
-}
-
-.portfolio-thumb img{
-width:100%;
-height:100%;
-object-fit:cover;
-object-position:top;
-display:block;
-filter:grayscale(100%) contrast(1.05);
-transition:filter .5s ease, transform .6s ease;
-}
-
-.portfolio-card:hover .portfolio-thumb img{
-filter:grayscale(0%) contrast(1);
-transform:scale(1.06);
-}
-
-.portfolio-thumb::after{
-content:"";
-position:absolute;
-inset:0;
-border:1px solid transparent;
-transition:.3s;
-}
-
-.portfolio-meta{
-padding:18px 20px 22px;
-display:flex;
-justify-content:space-between;
-align-items:center;
-border-top:1px solid var(--line);
-}
-
-.portfolio-meta h5{
-font-family:'Inter',sans-serif;
-font-weight:600;
-font-size:.95rem;
-}
-
-.portfolio-meta span{
-display:block;
-margin-top:2px;
-font-weight:300;
-font-size:.75rem;
-color:var(--gray);
-}
-
-.portfolio-arrow{
-font-size:1.3rem;
-transition:.3s;
-}
-
-.portfolio-card:hover .portfolio-arrow{
-transform:translateX(6px);
-}
-
-/* mid cta */
-
-.mid-cta{
-background:var(--black);
-color:#fff;
-text-align:center;
-padding:110px 0;
-}
-
-.mid-cta h2{
-color:#fff;
-}
-
-.mid-cta p{
-color:#aaa;
-max-width:480px;
-margin:0 auto 34px;
-}
-
-/* community */
-
-.giving-back{
-background:#fff;
-}
-
-/* process */
-
-.process{
-background:var(--off);
-}
-
-.steps{
-margin-top:60px;
-}
-
-.step-row{
-display:grid;
-grid-template-columns:120px 1fr;
-gap:30px;
-border-top:1px solid var(--line);
-padding:36px 0;
-align-items:baseline;
-}
-
-.step-row:last-child{
-border-bottom:1px solid var(--line);
-}
-
-.step-num{
-font-family:'Bebas Neue',sans-serif;
-font-size:3.5rem;
-color:var(--line);
-}
-
-.step-row h3{
-font-size:1.8rem;
-text-transform:uppercase;
-margin-bottom:8px;
-}
-
-.step-row p{
-max-width:520px;
-margin-bottom:0;
-}
-
-/* contact */
-
-.contact{
-background:var(--black);
-color:#fff;
-}
-
-.contact h2{
-color:#fff;
-}
-
-.contact p{
-color:#bbb;
-}
-
-.contact-email{
-font-family:'Bebas Neue',sans-serif;
-font-size:1.6rem;
-color:#fff !important;
-letter-spacing:1px;
-margin-bottom:30px;
-display:inline-block;
-}
-
-.footer{
-background:var(--black);
-color:#777;
-padding:26px 40px;
-text-align:center;
-font-size:.75rem;
-letter-spacing:.5px;
-border-top:1px solid #222;
-}
-
-@media(max-width:960px){
-header{padding:22px 25px;}
-.hero-grid,.two-col{grid-template-columns:1fr;}
-.hero-photo{justify-self:center;margin-top:50px;}
-.step-row{grid-template-columns:1fr;gap:10px;}
-.portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
-.nav-toggle{display:flex;z-index:201;}
-nav{
-position:fixed;
-top:82px;right:20px;width:min(280px,calc(100vw - 40px));height:auto;padding:0;transform:translateY(-8px);
-background:rgba(255,255,255,.98);border:none;border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,.14);
-max-height:0;overflow:hidden;visibility:hidden;opacity:0;pointer-events:none;
-transition:max-height .35s ease,opacity .2s ease,transform .2s ease,visibility .35s;
-}
-nav.open{max-height:min(440px,calc(100vh - 120px));overflow-y:auto;visibility:visible;opacity:1;pointer-events:auto;transform:translateY(0);}
-nav ul{flex-direction:column;gap:0;padding:12px;}
-nav a{padding:14px 12px;border:none;border-radius:8px;color:var(--black);}
-nav li:last-child a{border-bottom:none;}
-nav a:hover{background:var(--off);}
-h1{font-size:4.5rem;}
-}
-
-@media(max-width:640px){
-.container{padding:0 25px;}
-section{padding:90px 0;}
-header{padding:22px 25px;}
-.portfolio-grid{grid-template-columns:1fr;}
-h1{font-size:3.4rem;}
-h2{font-size:2.4rem;}
-}
-
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grace Villarino — Digital Stewardship for Australian Community & Purpose</title>
+  <meta name="description" content="Reliable, low-maintenance websites, technical care, and plain-English volunteer guides for Australian non-profits, Community Land Trusts, co-ops, and social enterprises." />
+  
+  <!-- Google Fonts (Option 1: Warm Editorial): Fraunces (wordmark), Newsreader (headings), Plus Jakarta Sans (body), JetBrains Mono (figures) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Fraunces:opsz,SOFT,wght@9..144,50,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            linen: '#FAF9F6',
+            sand: '#F2EFE9',
+            forest: {
+              DEFAULT: '#1E4638',
+              dark: '#153328',
+              light: '#2B5E4C',
+              tint: '#EBF1EE'
+            },
+            terracotta: {
+              DEFAULT: '#C06C47',
+              dark: '#A35634',
+              tint: '#F9EFEA'
+            },
+            ink: {
+              DEFAULT: '#1F2421',
+              muted: '#4E5752',
+              subtle: '#6E7772'
+            },
+            stoneborder: '#E2DDD3'
+          },
+          fontFamily: {
+            serif: ['Newsreader', 'Georgia', 'serif'],
+            fraunces: ['Fraunces', 'Georgia', 'serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Subtle organic paper grain &amp; architectural patterns */
+    .bg-dot-pattern {
+      background-image: radial-gradient(rgba(30, 70, 56, 0.08) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    .bg-topo-pattern {
+      background-image: url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 60c20-18 40-18 60 0s40 18 60 0M0 30c20-18 40-18 60 0s40 18 60 0M0 90c20-18 40-18 60 0s40 18 60 0' fill='none' stroke='%231E4638' stroke-width='0.75' stroke-opacity='0.055'/%3E%3C/svg%3E");
+      background-size: 120px 120px;
+    }
+    .card-elevated {
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease;
+    }
+    .card-elevated:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px -8px rgba(30, 70, 56, 0.08), 0 4px 10px -4px rgba(192, 108, 71, 0.05);
+      border-color: rgba(30, 70, 56, 0.28);
+    }
+    .nav-link-underline {
+      position: relative;
+    }
+    .nav-link-underline::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 4px;
+      width: 100%;
+      height: 1.5px;
+      background-color: #C06C47;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.25s ease;
+    }
+    .nav-link-underline:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+  </style>
 </head>
-
-<body>
-
-<header>
-<a class="logo" href="#top">GRACE VILLARINO</a>
-
-<nav>
-<ul>
-<li><a href="#about" onclick="document.querySelector('nav').classList.remove('open');document.body.classList.remove('nav-open')">ABOUT</a></li>
-<li><a href="#portfolio" onclick="document.querySelector('nav').classList.remove('open');document.body.classList.remove('nav-open')">PORTFOLIO</a></li>
-<li><a href="#services" onclick="document.querySelector('nav').classList.remove('open');document.body.classList.remove('nav-open')">SERVICES</a></li>
-<li><a href="#process" onclick="document.querySelector('nav').classList.remove('open');document.body.classList.remove('nav-open')">PROCESS</a></li>
-<li><a href="#giving" onclick="document.querySelector('nav').classList.remove('open');document.body.classList.remove('nav-open')">COMMUNITY</a></li>
-<li><a href="#contact" onclick="document.querySelector('nav').classList.remove('open');document.body.classList.remove('nav-open')">CONTACT</a></li>
-</ul>
-</nav>
-
-<button class="nav-toggle" aria-label="Toggle menu" onclick="document.querySelector('nav').classList.toggle('open');document.body.classList.toggle('nav-open')"><span></span></button>
-</header>
-
-<section class="hero" id="top">
-
-<div class="container">
-
-<div class="hero-grid">
-
-<div>
-<div class="kicker">AI SOLUTIONS SPECIALIST</div>
-<h1>
-AI SOLUTIONS<br>
-FOR GROWING<br>
-BUSINESSES
-</h1>
-<p class="hero-sub">
-Websites · Automation · Digital Systems — helping businesses work smarter through practical AI implementation, automation, and modern digital solutions.
-</p>
-<br>
-<a class="btn btn-solid" href="#contact">CONTACT</a>
-</div>
-
-<div class="hero-photo">
-<img src="images/grace-villarino.jpg" alt="Grace Villarino">
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<div class="marquee">
-<div class="marquee-track">
-<span>WEBSITES &nbsp;·&nbsp; AUTOMATION &nbsp;·&nbsp; AI SOLUTIONS &nbsp;·&nbsp; DIGITAL SYSTEMS &nbsp;·&nbsp; WORDPRESS &nbsp;·&nbsp; </span>
-<span>WEBSITES &nbsp;·&nbsp; AUTOMATION &nbsp;·&nbsp; AI SOLUTIONS &nbsp;·&nbsp; DIGITAL SYSTEMS &nbsp;·&nbsp; WORDPRESS &nbsp;·&nbsp; </span>
-</div>
-</div>
-
-<section class="about" id="about">
-
-<div class="container">
-
-<div class="two-col">
-
-<div>
-<div class="kicker">(01) ABOUT</div>
-<h2>
-HELLO.<br>
-WONDERFUL TO<br>
-MEET YOU.
-</h2>
-
-<div class="stat-row">
-<div>
-<span class="stat-num">15+</span>
-<span class="stat-label">Years Experience</span>
-</div>
-<div>
-<span class="stat-num">16</span>
-<span class="stat-label">Sites Delivered</span>
-</div>
-<div>
-<span class="stat-num">3</span>
-<span class="stat-label">Continents Served</span>
-</div>
-</div>
-</div>
-
-<div>
-
-<p>
-I'm Grace Villarino, an AI Solutions Specialist with over 15 years of experience building websites and digital systems for businesses around the world.
-</p>
-
-<p>
-Today I help organizations identify practical ways to use AI, automation, and modern web technologies to streamline operations, improve efficiency, and create better customer experiences.
-</p>
-
-<p>
-My focus isn't on AI hype. It's on delivering solutions that solve real business problems and create measurable results.
-</p>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="portfolio" id="portfolio">
-
-<div class="container">
-
-<div class="kicker">(02) PORTFOLIO</div>
-<h2>SELECTED WORK</h2>
-
-<div class="portfolio-head">
-<span class="portfolio-label filled">WORDPRESS WEBSITES</span>
-</div>
-
-<div class="portfolio-grid">
-
-<a class="portfolio-card" href="https://wearemodus.co/" target="_blank" rel="noopener">
-<div class="portfolio-thumb"><img src="images/portfolio/wearemodus.jpg" alt="We Are Modus website" loading="lazy"></div>
-<div class="portfolio-meta"><div><h5>We Are Modus</h5><span>wearemodus.co</span></div><span class="portfolio-arrow">→</span></div>
-</a>
-
-<a class="portfolio-card" href="https://nicholsonsrestaurant.co.uk/" target="_blank" rel="noopener">
-<div class="portfolio-thumb"><img src="images/portfolio/nicholsonsrestaurant.jpg" alt="Nicholsons Restaurant website" loading="lazy"></div>
-<div class="portfolio-meta"><div><h5>Nicholsons Restaurant</h5><span>nicholsonsrestaurant.co.uk</span></div><span class="portfolio-arrow">→</span></div>
-</a>
-
-<a class="portfolio-card" href="https://www.burleighesplanade.com/" target="_blank" rel="noopener">
-<div class="portfolio-thumb"><img src="images/portfolio/burleighesplanade.jpg" alt="Burleigh Esplanade website" loading="lazy"></div>
-<div class="portfolio-meta"><div><h5>Burleigh Esplanade</h5><span>burleighesplanade.com</span></div><span class="portfolio-arrow">→</span></div>
-</a>
-
-<a class="portfolio-card" href="https://www.emsau.org/" target="_blank" rel="noopener">
-<div class="portfolio-thumb"><img src="images/portfolio/emsau.jpg" alt="EMS Australia website" loading="lazy"></div>
-<div class="portfolio-meta"><div><h5>EMS Australia</h5><span>emsau.org</span></div><span class="portfolio-arrow">→</span></div>
-</a>
-
-<a class="portfolio-card" href="https://www.messageinateacup.org/" target="_blank" rel="noopener">
-<div class="portfolio-thumb"><img src="images/portfolio/messageinateacup.jpg" alt="Message In A Teacup website" loading="lazy"></div>
-<div class="portfolio-meta"><div><h5>Message In A Teacup</h5><span>messageinateacup.org</span></div><span class="portfolio-arrow">→</span></div>
-</a>
-
-<a class="portfolio-card" href="https://swisslanna.com/" target="_blank" rel="noopener">
-<div class="portfolio-thumb"><img src="images/portfolio/swisslanna.jpg" alt="Swiss Lanna website" loading="lazy"></div>
-<div class="portfolio-meta"><div><h5>Swiss Lanna</h5><span>swisslanna.com</span></div><span class="portfolio-arrow">→</span></div>
-</a>
-
-<a class="portfolio-card" href="https://www.allstates.au/" target="_blank" rel="noopener">
-<div class="portfolio-thumb"><img src="images/portfolio/allstates.jpg" alt="All States website" loading="lazy"></div>
-<div class="portfolio-meta"><div><h5>All States</h5><span>allstates.au</span></div><span class="portfolio-arrow">→</span></div>
-</a>
-
-<a class="portfolio-card" href="https://www.comolegalcoaching.com/" target="_blank" rel="noopener">
-<div class="portfolio-thumb"><img src="images/portfolio/comolegalcoaching.jpg" alt="Como Legal Coaching website" loading="lazy"></div>
-<div class="portfolio-meta"><div><h5>Como Legal Coaching</h5><span>comolegalcoaching.com</span></div><span class="portfolio-arrow">→</span></div>
-</a>
-
-<a class="portfolio-card" href="https://www.idcphilippines.org/" target="_blank" rel="noopener">
-<div class="portfolio-thumb"><img src="images/portfolio/idcphilippines.jpg" alt="IDC Philippines website" loading="lazy"></div>
-<div class="portfolio-meta"><div><h5>IDC Philippines</h5><span>idcphilippines.org</span></div><span class="portfolio-arrow">→</span></div>
-</a>
-
-<a class="portfolio-card" href="https://www.neptunediving.com/" target="_blank" rel="noopener">
-<div class="portfolio-thumb"><img src="images/portfolio/neptunediving.jpg" alt="Neptune Diving website" loading="lazy"></div>
-<div class="portfolio-meta"><div><h5>Neptune Diving</h5><span>neptunediving.com</span></div><span class="portfolio-arrow">→</span></div>
-</a>
-
-<a class="portfolio-card" href="https://www.neighbourhoodconnect.org.au/" target="_blank" rel="noopener">
-<div class="portfolio-thumb"><img src="images/portfolio/neighbourhoodconnect.jpg" alt="Neighbourhood Connect website" loading="lazy"></div>
-<div class="portfolio-meta"><div><h5>Neighbourhood Connect</h5><span>neighbourhoodconnect.org.au</span></div><span class="portfolio-arrow">→</span></div>
-</a>
-
-</div>
-
-<div class="portfolio-head">
-<span class="portfolio-label">AI-SUPPORTED SITES</span>
-</div>
-
-<div class="portfolio-grid">
-
-<a class="portfolio-card" href="https://gomoalboal.com/" target="_blank" rel="noopener">
-<div class="portfolio-thumb"><img src="images/portfolio/gomoalboal.jpg" alt="Go Moalboal website" loading="lazy"></div>
-<div class="portfolio-meta"><div><h5>Go Moalboal</h5><span>gomoalboal.com</span></div><span class="portfolio-arrow">→</span></div>
-</a>
-
-<a class="portfolio-card" href="https://www.fisheyeproductions.com.au/" target="_blank" rel="noopener">
-<div class="portfolio-thumb"><img src="images/portfolio/fisheyeproductions.jpg" alt="Fisheye Productions website" loading="lazy"></div>
-<div class="portfolio-meta"><div><h5>Fisheye Productions</h5><span>fisheyeproductions.com.au</span></div><span class="portfolio-arrow">→</span></div>
-</a>
-
-<a class="portfolio-card" href="https://emoksguesthouse.com/" target="_blank" rel="noopener">
-<div class="portfolio-thumb"><img src="images/portfolio/emoksguesthouse.jpg" alt="Emok's Guesthouse website" loading="lazy"></div>
-<div class="portfolio-meta"><div><h5>Emok's Guesthouse</h5><span>emoksguesthouse.com</span></div><span class="portfolio-arrow">→</span></div>
-</a>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="mid-cta">
-<div class="container">
-<div class="kicker on-dark" style="justify-content:center;">LIKE WHAT YOU SEE</div>
-<h2>LET'S BUILD YOURS</h2>
-<p>Let's talk about what a website like this could do for your business.</p>
-<a class="btn btn-invert" href="#contact">CONTACT</a>
-</div>
-</section>
-
-<section class="services" id="services">
-
-<div class="container">
-
-<div class="two-col">
-
-<div>
-<div class="kicker on-dark">(03) SERVICES</div>
-<h2>
-WHAT I DO
-</h2>
-<p>
-Whether you're exploring AI for the first time or looking to improve existing systems, I can help identify opportunities and implement practical solutions that create measurable business value.
-</p>
-</div>
-
-<div>
-<ul class="service-list">
-<li>AI Website Solutions <span>01</span></li>
-<li>Workflow Automation <span>02</span></li>
-<li>Digital Transformation <span>03</span></li>
-<li>WordPress Development <span>04</span></li>
-</ul>
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="projects">
-
-<div class="container">
-
-<div class="kicker">WHAT I HELP WITH</div>
-<h2>WHERE I ADD VALUE</h2>
-
-<div class="project-grid">
-
-<div class="project-card">
-<span class="num">01</span>
-<h3>AI Website Solutions</h3>
-<p>
-AI assistants, lead generation, customer support, knowledge bases and modern website experiences.
-</p>
-</div>
-
-<div class="project-card">
-<span class="num">02</span>
-<h3>Workflow Automation</h3>
-<p>
-Reduce repetitive work through intelligent automation and connected business systems.
-</p>
-</div>
-
-<div class="project-card">
-<span class="num">03</span>
-<h3>Digital Transformation</h3>
-<p>
-Modernize processes, improve efficiency and create scalable systems for growth.
-</p>
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="giving-back" id="giving">
-
-<div class="container">
-
-<div class="two-col">
-
-<div>
-<div class="kicker">(04) COMMUNITY</div>
-<h2>
-SHARING<br>
-KNOWLEDGE
-</h2>
-</div>
-
-<div>
-
-<p>
-Technology has opened many opportunities throughout my career.
-</p>
-
-<p>
-I enjoy helping others learn digital skills, understand emerging technologies, and explore practical ways AI can improve their work and businesses.
-</p>
-
-<p>
-Through mentoring, open-source projects and community involvement, I believe knowledge becomes more valuable when shared.
-</p>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="process" id="process">
-
-<div class="container">
-
-<div class="kicker">(05) PROCESS</div>
-<h2>HOW WE WORK TOGETHER</h2>
-
-<div class="steps">
-
-<div class="step-row">
-<div class="step-num">01</div>
-<div>
-<h3>Discover</h3>
-<p>Identify opportunities, challenges and business goals.</p>
-</div>
-</div>
-
-<div class="step-row">
-<div class="step-num">02</div>
-<div>
-<h3>Design</h3>
-<p>Develop a practical AI and automation strategy.</p>
-</div>
-</div>
-
-<div class="step-row">
-<div class="step-num">03</div>
-<div>
-<h3>Implement</h3>
-<p>Build, integrate and deploy the solution.</p>
-</div>
-</div>
-
-<div class="step-row">
-<div class="step-num">04</div>
-<div>
-<h3>Optimize</h3>
-<p>Measure outcomes and continuously improve.</p>
-</div>
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="contact" id="contact">
-
-<div class="container">
-
-<div class="two-col">
-
-<div>
-<div class="kicker on-dark">(06) CONTACT</div>
-<h2>
-LET'S BUILD<br>
-SOMETHING<br>
-SMARTER
-</h2>
-</div>
-
-<div>
-
-<p>
-Whether you're curious about AI, want to automate workflows, modernize your website, or improve business processes, I'd love to hear about your project.
-</p>
-
-<a class="contact-email" href="mailto:me@gracevillarino.com">me@gracevillarino.com</a>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<footer class="footer">
-© 2026 Grace Villarino · AI Solutions Specialist · Websites, Automation & Digital Systems
-</footer>
-
+<body class="bg-linen text-ink font-sans antialiased selection:bg-forest selection:text-linen">
+
+  <!-- Skip to content link for accessibility -->
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-forest focus:text-linen focus:px-4 focus:py-2 focus:rounded-lg focus:text-sm focus:font-medium">
+    Skip to main content
+  </a>
+
+  <!-- 1. Header / Navigation -->
+  <header class="sticky top-0 z-40 bg-linen/95 backdrop-blur-sm border-b border-stoneborder">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Mark -->
+        <a href="#" class="group flex flex-col focus:outline-none">
+          <span class="font-fraunces text-xl sm:text-2xl font-semibold tracking-[-0.015em] leading-tight text-ink group-hover:text-forest transition-colors">
+            Grace Villarino
+          </span>
+          <span class="font-sans font-semibold text-[10px] sm:text-[11px] uppercase tracking-[0.12em] text-terracotta mt-1">
+            Digital Stewardship for Community &amp; Purpose
+          </span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-ink-muted" aria-label="Primary Navigation">
+          <a href="#who-its-for" class="nav-link-underline hover:text-forest transition-colors py-2">Who It’s For</a>
+          <a href="#packages" class="nav-link-underline hover:text-forest transition-colors py-2">Packages</a>
+          <a href="#on-call" class="nav-link-underline hover:text-forest transition-colors py-2">On-Call Options</a>
+          <a href="#how-i-work" class="nav-link-underline hover:text-forest transition-colors py-2">How I Work</a>
+          <a href="#faq" class="nav-link-underline hover:text-forest transition-colors py-2">FAQ</a>
+        </nav>
+
+        <!-- Primary Header CTA & Mobile Menu Button -->
+        <div class="flex items-center gap-3">
+          <a href="#enquire" class="inline-flex items-center justify-center px-4 py-2.5 sm:px-5 rounded-xl bg-forest text-linen text-sm font-medium hover:bg-forest-dark transition-colors shadow-sm">
+            Start a Conversation
+          </a>
+          <button id="mobile-menu-btn" type="button" class="md:hidden p-2.5 rounded-xl border border-stoneborder text-ink hover:bg-sand transition-colors" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle Menu">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path id="menu-icon-open" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+              <path id="menu-icon-close" class="hidden" stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Navigation -->
+      <nav id="mobile-menu" class="hidden md:hidden pb-5 pt-2 border-t border-stoneborder flex flex-col gap-2 text-sm font-medium text-ink-muted" aria-label="Mobile Navigation">
+        <a href="#who-its-for" class="mobile-nav-link px-3 py-2.5 rounded-lg hover:bg-sand hover:text-forest">Who It’s For</a>
+        <a href="#packages" class="mobile-nav-link px-3 py-2.5 rounded-lg hover:bg-sand hover:text-forest">Packages</a>
+        <a href="#on-call" class="mobile-nav-link px-3 py-2.5 rounded-lg hover:bg-sand hover:text-forest">On-Call Options</a>
+        <a href="#how-i-work" class="mobile-nav-link px-3 py-2.5 rounded-lg hover:bg-sand hover:text-forest">How I Work</a>
+        <a href="#faq" class="mobile-nav-link px-3 py-2.5 rounded-lg hover:bg-sand hover:text-forest">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- 2. Hero Section -->
+    <section class="relative overflow-hidden pt-12 pb-16 sm:pt-20 sm:pb-24 border-b border-stoneborder">
+      <!-- Subtle Background Shapes & Dot Pattern -->
+      <div class="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
+        <div class="absolute inset-0 bg-dot-pattern opacity-60 [mask-image:radial-gradient(ellipse_at_top_right,black_30%,transparent_75%)]"></div>
+        <div class="absolute -top-24 -right-24 w-[420px] h-[420px] rounded-full bg-forest-tint/70 blur-3xl"></div>
+        <div class="absolute top-36 -left-24 w-[340px] h-[340px] rounded-full bg-terracotta-tint/80 blur-3xl"></div>
+      </div>
+
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <!-- Eyebrow Badge -->
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sand border border-stoneborder text-xs sm:text-sm font-medium text-forest mb-6">
+          <span class="w-2 h-2 rounded-full bg-terracotta"></span>
+          <span>Australian Sole Trader &bull; Direct Accountability &bull; Zero Agency Bloat</span>
+        </div>
+
+        <!-- Headline -->
+        <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.4rem] font-medium tracking-tight text-ink leading-[1.12] max-w-4xl mb-6">
+          Reliable, low-maintenance websites for community organizations and purpose-driven teams.
+        </h1>
+
+        <!-- Subheadline -->
+        <p class="text-lg sm:text-xl text-ink-muted leading-relaxed max-w-3xl mb-9">
+          Small teams and volunteer committees shouldn’t have to wrestle with slow websites, broken forms, or confusing agency retainers. I help Australian non-profits, co-ops, and social enterprises keep their digital presence fast, secure, and easy for anyone on your team to update.
+        </p>
+
+        <!-- Primary & Secondary CTAs -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mb-14">
+          <a href="#packages" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-forest text-linen font-medium text-base hover:bg-forest-dark transition-colors shadow-sm">
+            Explore Fixed Packages
+          </a>
+          <button type="button" onclick="selectPackageAndScroll('Free 5-Minute Site Check')" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-sand text-ink font-medium text-base border border-stoneborder hover:border-forest/40 hover:bg-sand/80 transition-colors">
+            Request a Free 5-Minute Site Check
+          </button>
+        </div>
+
+        <!-- Trust Strip: 3 Concise Pillars -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-8 border-t border-stoneborder">
+          <div class="card-elevated flex items-start gap-3.5 p-5 rounded-2xl bg-linen/90 border border-stoneborder shadow-xs">
+            <div class="mt-0.5 p-2 rounded-xl bg-forest-tint text-forest shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+              </svg>
+            </div>
+            <div>
+              <h2 class="font-semibold text-sm text-ink">Plain-English Volunteer Guides</h2>
+              <p class="text-xs text-ink-muted mt-1 leading-relaxed">Clear visual step-by-step docs so new committee members never feel stuck.</p>
+            </div>
+          </div>
+
+          <div class="card-elevated flex items-start gap-3.5 p-5 rounded-2xl bg-linen/90 border border-stoneborder shadow-xs">
+            <div class="mt-0.5 p-2 rounded-xl bg-forest-tint text-forest shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
+              </svg>
+            </div>
+            <div>
+              <h2 class="font-semibold text-sm text-ink">Lightweight &amp; Low-Carbon Builds</h2>
+              <p class="text-xs text-ink-muted mt-1 leading-relaxed">Fast-loading pages that save energy, lower hosting bills, and work on rural connections.</p>
+            </div>
+          </div>
+
+          <div class="card-elevated flex items-start gap-3.5 p-5 rounded-2xl bg-linen/90 border border-stoneborder shadow-xs">
+            <div class="mt-0.5 p-2 rounded-xl bg-forest-tint text-forest shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+              </svg>
+            </div>
+            <div>
+              <h2 class="font-semibold text-sm text-ink">Direct Support — No Middlemen</h2>
+              <p class="text-xs text-ink-muted mt-1 leading-relaxed">You work directly with Grace—no junior handoffs, ticket mazes, or surprise markups.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Who This Is For (Niche Focus & Pain Points Solved) -->
+    <section id="who-its-for" class="relative overflow-hidden py-16 sm:py-24 bg-sand/50 border-b border-stoneborder">
+      <div class="pointer-events-none absolute inset-0 bg-topo-pattern opacity-80" aria-hidden="true"></div>
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <div class="max-w-3xl mb-12">
+          <p class="text-xs font-semibold uppercase tracking-widest text-terracotta mb-2">Who This Is For</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-ink tracking-tight mb-4">
+            Built for organizations stewarding shared community value.
+          </h2>
+          <p class="text-base sm:text-lg text-ink-muted leading-relaxed">
+            Most web agencies are priced for venture-backed startups or retail brands. I focus specifically on lean, high-trust Australian organizations where every dollar and volunteer hour counts.
+          </p>
+        </div>
+
+        <!-- 4 Niche Organization Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-14">
+          <div class="card-elevated bg-linen p-6 rounded-2xl border border-stoneborder flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-2.5 py-1 rounded-lg bg-forest-tint text-forest text-xs font-semibold mb-4">01</span>
+              <h3 class="font-serif text-xl font-medium text-ink mb-2">Australian Non-Profits &amp; Grassroots Charities</h3>
+              <p class="text-sm text-ink-muted leading-relaxed">
+                ACNC-registered charities and local advocacy groups needing dependable donation flows, clear governance pages, and board-ready invoicing.
+              </p>
+            </div>
+          </div>
+
+          <div class="card-elevated bg-linen p-6 rounded-2xl border border-stoneborder flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-2.5 py-1 rounded-lg bg-forest-tint text-forest text-xs font-semibold mb-4">02</span>
+              <h3 class="font-serif text-xl font-medium text-ink mb-2">Community Land Trusts &amp; Co-ops</h3>
+              <p class="text-sm text-ink-muted leading-relaxed">
+                Housing collectives, energy co-ops, and member-owned commons requiring clear public explainers, member resources, and long-term digital stability.
+              </p>
+            </div>
+          </div>
+
+          <div class="card-elevated bg-linen p-6 rounded-2xl border border-stoneborder flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-2.5 py-1 rounded-lg bg-forest-tint text-forest text-xs font-semibold mb-4">03</span>
+              <h3 class="font-serif text-xl font-medium text-ink mb-2">Tool Libraries, Repair Cafes &amp; Circular Hubs</h3>
+              <p class="text-sm text-ink-muted leading-relaxed">
+                Neighborhood libraries of things, fix-it collectives, and waste-reduction hubs that run on rotating volunteers and tight operational budgets.
+              </p>
+            </div>
+          </div>
+
+          <div class="card-elevated bg-linen p-6 rounded-2xl border border-stoneborder flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-2.5 py-1 rounded-lg bg-forest-tint text-forest text-xs font-semibold mb-4">04</span>
+              <h3 class="font-serif text-xl font-medium text-ink mb-2">Regenerative Farms &amp; Purpose-Driven Businesses</h3>
+              <p class="text-sm text-ink-muted leading-relaxed">
+                Local food hubs, ethical makers, and regional growers who want a calm, honest website that works reliably without constant tinkering.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pain Points Solved Strip -->
+        <div class="bg-linen rounded-2xl border border-stoneborder p-6 sm:p-8">
+          <h3 class="font-serif text-2xl font-medium text-ink mb-6">
+            Practical problems we take off your committee’s plate
+          </h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="flex items-start gap-3.5">
+              <span class="mt-1 w-5 h-5 rounded-full bg-terracotta-tint text-terracotta flex items-center justify-center shrink-0 font-bold text-xs">&#10003;</span>
+              <div>
+                <h4 class="font-semibold text-sm text-ink">Committee &amp; Volunteer Turnover</h4>
+                <p class="text-sm text-ink-muted mt-1 leading-relaxed">No more lost logins or mystery setups when a secretary steps down. Every site gets organized credentials and custom visual editing guides.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <span class="mt-1 w-5 h-5 rounded-full bg-terracotta-tint text-terracotta flex items-center justify-center shrink-0 font-bold text-xs">&#10003;</span>
+              <div>
+                <h4 class="font-semibold text-sm text-ink">Bloated, Fragile WordPress Sites</h4>
+                <p class="text-sm text-ink-muted mt-1 leading-relaxed">We strip out heavy page builders and conflicting plugins that slow down mobile visitors and trigger unexpected security warnings.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <span class="mt-1 w-5 h-5 rounded-full bg-terracotta-tint text-terracotta flex items-center justify-center shrink-0 font-bold text-xs">&#10003;</span>
+              <div>
+                <h4 class="font-semibold text-sm text-ink">Donation Receipts &amp; Member Emails Landing in Spam</h4>
+                <p class="text-sm text-ink-muted mt-1 leading-relaxed">Proper DNS authentication (SPF, DKIM, and DMARC) so crucial emails from your domain actually reach supporters’ inboxes.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <span class="mt-1 w-5 h-5 rounded-full bg-terracotta-tint text-terracotta flex items-center justify-center shrink-0 font-bold text-xs">&#10003;</span>
+              <div>
+                <h4 class="font-semibold text-sm text-ink">Fear of Breaking the Layout</h4>
+                <p class="text-sm text-ink-muted mt-1 leading-relaxed">Locked-down templates and daily off-site backups mean volunteers can post board minutes or event dates without worrying about wrecking the site.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Fixed-Scope Packages -->
+    <section id="packages" class="relative overflow-hidden py-16 sm:py-24 border-b border-stoneborder">
+      <div class="pointer-events-none absolute -top-32 left-1/2 -translate-x-1/2 w-[680px] h-[320px] rounded-full bg-forest-tint/40 blur-3xl -z-10" aria-hidden="true"></div>
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <div class="max-w-3xl mb-12">
+          <p class="text-xs font-semibold uppercase tracking-widest text-terracotta mb-2">Transparent Pricing</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-ink tracking-tight mb-4">
+            Fixed-scope packages your board can approve with confidence.
+          </h2>
+          <p class="text-base sm:text-lg text-ink-muted leading-relaxed">
+            No vague hourly estimates or hidden agency retainers. Choose a one-off tune-up, ongoing volunteer care, or a lightweight new build—with no GST charged while operating under the $75k threshold.
+          </p>
+        </div>
+
+        <!-- 3-Card Package Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-7 items-stretch">
+
+          <!-- Tier 1 -->
+          <article class="bg-linen rounded-2xl border border-stoneborder p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="text-xs font-semibold uppercase tracking-wider text-ink-subtle">Tier 01 &bull; One-Off</span>
+                <span class="px-2.5 py-1 rounded-full bg-sand text-ink-muted text-xs font-medium">3–5 Day Turnaround</span>
+              </div>
+              <h3 class="font-serif text-2xl font-medium text-ink mb-2">Digital Health &amp; Speed Tune-Up</h3>
+              <p class="text-sm text-ink-muted leading-relaxed mb-6">
+                Best for organizations with an existing WordPress site that feels slow, outdated, or neglected since a volunteer built it years ago.
+              </p>
+
+              <div class="pb-6 mb-6 border-b border-stoneborder">
+                <div class="flex items-baseline gap-1.5">
+                  <span class="font-mono text-2xl sm:text-[1.65rem] font-medium text-ink">$450 – $650</span>
+                  <span class="text-xs font-medium text-ink-muted">AUD (fixed one-off)</span>
+                </div>
+                <p class="text-xs text-forest mt-1 font-medium">No GST charged (saves 10%)</p>
+              </div>
+
+              <ul class="space-y-3 text-sm text-ink-muted mb-8">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-forest font-bold mt-0.5">&#10003;</span>
+                  <span>Full off-site backup, core &amp; plugin security updates</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-forest font-bold mt-0.5">&#10003;</span>
+                  <span>Bloat &amp; redundant plugin cleanup</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-forest font-bold mt-0.5">&#10003;</span>
+                  <span>Mobile speed &amp; caching optimization</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-forest font-bold mt-0.5">&#10003;</span>
+                  <span>DNS &amp; email authentication check (SPF, DKIM, DMARC)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-forest font-bold mt-0.5">&#10003;</span>
+                  <span>Broken link, donation form &amp; mobile layout audit</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-forest font-bold mt-0.5">&#10003;</span>
+                  <span><strong>1-Page Plain-English Handover Sheet</strong> for your committee</span>
+                </li>
+              </ul>
+            </div>
+
+            <button type="button" onclick="selectPackageAndScroll('Tier 1: Digital Health & Speed Tune-Up ($450–$650 AUD)')" class="w-full py-3.5 px-5 rounded-xl bg-sand text-ink font-medium text-sm border border-stoneborder hover:border-forest hover:bg-forest hover:text-linen transition-colors">
+              Select Tune-Up Package
+            </button>
+          </article>
+
+          <!-- Tier 2 (Highlighted) -->
+          <article class="bg-forest text-linen rounded-2xl border-2 border-forest p-7 flex flex-col justify-between shadow-lg relative">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="text-xs font-semibold uppercase tracking-wider text-linen/80">Tier 02 &bull; Monthly Care</span>
+                <span class="px-3 py-1 rounded-full bg-terracotta text-linen text-xs font-semibold">Most Popular for Committees</span>
+              </div>
+              <h3 class="font-serif text-2xl font-medium text-linen mb-2">Community Care &amp; Volunteer Support</h3>
+              <p class="text-sm text-linen/85 leading-relaxed mb-6">
+                Best for understaffed non-profits, tool libraries, and co-ops that lose institutional knowledge every time a volunteer steps down.
+              </p>
+
+              <div class="pb-6 mb-6 border-b border-linen/20">
+                <div class="flex items-baseline gap-1.5">
+                  <span class="font-mono text-2xl sm:text-[1.65rem] font-medium text-linen">$95 – $145</span>
+                  <span class="text-xs font-medium text-linen/80">AUD / month</span>
+                </div>
+                <p class="text-xs text-linen/80 mt-1">Cancel anytime &bull; Zero lock-in contracts</p>
+              </div>
+
+              <ul class="space-y-3 text-sm text-linen/90 mb-8">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-terracotta font-bold mt-0.5">&#10003;</span>
+                  <span>Weekly software updates &amp; daily off-site backups</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-terracotta font-bold mt-0.5">&#10003;</span>
+                  <span>24/7 automated uptime &amp; SSL monitoring</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-terracotta font-bold mt-0.5">&#10003;</span>
+                  <span>Up to <strong>1 hour/month of content updates</strong> (completed within 2 business days)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-terracotta font-bold mt-0.5">&#10003;</span>
+                  <span><strong>Custom visual “How-To” micro-guides</strong> whenever new volunteers join</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-terracotta font-bold mt-0.5">&#10003;</span>
+                  <span>Optional quarterly 15-minute check-in call or email review</span>
+                </li>
+              </ul>
+            </div>
+
+            <button type="button" onclick="selectPackageAndScroll('Tier 2: Community Care & Volunteer Support ($95–$145 AUD/mo)')" class="w-full py-3.5 px-5 rounded-xl bg-linen text-forest font-semibold text-sm hover:bg-sand transition-colors shadow-sm">
+              Select Monthly Care Plan
+            </button>
+          </article>
+
+          <!-- Tier 3 -->
+          <article class="bg-linen rounded-2xl border border-stoneborder p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="text-xs font-semibold uppercase tracking-wider text-ink-subtle">Tier 03 &bull; Fixed Project</span>
+                <span class="px-2.5 py-1 rounded-full bg-sand text-ink-muted text-xs font-medium">50% Deposit / 50% Launch</span>
+              </div>
+              <h3 class="font-serif text-2xl font-medium text-ink mb-2">Lightweight Community Hub Build</h3>
+              <p class="text-sm text-ink-muted leading-relaxed mb-6">
+                Best for new Community Land Trusts, local food co-ops, or established groups replacing an expensive, hard-to-maintain website.
+              </p>
+
+              <div class="pb-6 mb-6 border-b border-stoneborder">
+                <div class="flex items-baseline gap-1.5">
+                  <span class="font-mono text-2xl sm:text-[1.65rem] font-medium text-ink">$1,800 – $2,800</span>
+                  <span class="text-xs font-medium text-ink-muted">AUD (fixed project)</span>
+                </div>
+                <p class="text-xs text-forest mt-1 font-medium">Includes 1st month of Care Plan free</p>
+              </div>
+
+              <ul class="space-y-3 text-sm text-ink-muted mb-8">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-forest font-bold mt-0.5">&#10003;</span>
+                  <span>5–7 page fast, accessible site (locked-down WordPress or ultra-fast static Astro/Cloudflare for near-zero hosting cost)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-forest font-bold mt-0.5">&#10003;</span>
+                  <span>Clean donation, newsletter &amp; volunteer form setup (GiveNow, Raisely, Stripe)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-forest font-bold mt-0.5">&#10003;</span>
+                  <span>Mobile-first, high-contrast &amp; low-carbon optimization</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-forest font-bold mt-0.5">&#10003;</span>
+                  <span>Recorded 45-min team walkthrough + custom written manual</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-forest font-bold mt-0.5">&#10003;</span>
+                  <span>1st month of Tier 2 Community Care included</span>
+                </li>
+              </ul>
+            </div>
+
+            <button type="button" onclick="selectPackageAndScroll('Tier 3: Lightweight Community Hub Build ($1,800–$2,800 AUD)')" class="w-full py-3.5 px-5 rounded-xl bg-sand text-ink font-medium text-sm border border-stoneborder hover:border-forest hover:bg-forest hover:text-linen transition-colors">
+              Select Community Hub Build
+            </button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. On-Call & Flexible Backup Options -->
+    <section id="on-call" class="py-16 sm:py-24 bg-sand/60 border-b border-stoneborder">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-12">
+          <p class="text-xs font-semibold uppercase tracking-widest text-terracotta mb-2">Bounded On-Call Backup</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-ink tracking-tight mb-4">
+            Need fast backup when things go wrong?
+          </h2>
+          <p class="text-base sm:text-lg text-ink-muted leading-relaxed">
+            Small teams rarely have internal IT staff, yet an unguarded “24/7” promise burns out solo providers. These two options give your committee fast, reliable emergency backup with crystal-clear boundaries.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-7">
+          <!-- Option A -->
+          <div class="bg-linen rounded-2xl border border-stoneborder p-7 flex flex-col justify-between">
+            <div>
+              <div class="inline-block px-3 py-1 rounded-full bg-forest-tint text-forest text-xs font-semibold mb-4">
+                Option A &bull; Retainer Add-On
+              </div>
+              <h3 class="font-serif text-2xl font-medium text-ink mb-2">Priority On-Call Support Add-On</h3>
+              <p class="font-mono text-xl font-medium text-forest mb-4">
+                +$75 – +$120 <span class="font-sans text-xs font-normal text-ink-muted">AUD / month (on any Care Plan)</span>
+              </p>
+              <p class="text-sm text-ink-muted leading-relaxed mb-5">
+                Designed for organizations running active donation drives, public registrations, or time-sensitive community campaigns.
+              </p>
+              <ul class="space-y-3 text-sm text-ink-muted mb-7">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-forest font-bold mt-0.5">&#10003;</span>
+                  <span><strong>Same-Business-Day Response:</strong> Investigation begins within 4 business hours (Mon–Fri, 9am–5pm ACST/ACDT, excl. public holidays).</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-forest font-bold mt-0.5">&#10003;</span>
+                  <span><strong>Covers Real Emergencies:</strong> Site outages, broken donation or registration forms, security alerts, and urgent event-day fixes.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-forest font-bold mt-0.5">&#10003;</span>
+                  <span><strong>Optional Event Weekend Standby ($150–$250 AUD):</strong> Dedicated weekend coverage for your annual festival, AGM, or fundraising weekend.</span>
+                </li>
+              </ul>
+            </div>
+
+            <button type="button" onclick="selectPackageAndScroll('On-Call Option A: Priority Support Add-On (+$75–$120 AUD/mo)')" class="w-full py-3 px-4 rounded-xl bg-sand text-ink font-medium text-sm border border-stoneborder hover:border-forest hover:bg-forest hover:text-linen transition-colors">
+              Enquire About Priority Add-On
+            </button>
+          </div>
+
+          <!-- Option B -->
+          <div class="bg-linen rounded-2xl border border-stoneborder p-7 flex flex-col justify-between">
+            <div>
+              <div class="inline-block px-3 py-1 rounded-full bg-terracotta-tint text-terracotta text-xs font-semibold mb-4">
+                Option B &bull; Pay-As-You-Go Bank
+              </div>
+              <h3 class="font-serif text-2xl font-medium text-ink mb-2">Pre-Paid 5-Hour Flex Support Bank</h3>
+              <p class="font-mono text-xl font-medium text-forest mb-4">
+                $450 – $550 <span class="font-sans text-xs font-normal text-ink-muted">AUD upfront (valid for 12 months)</span>
+              </p>
+              <p class="text-sm text-ink-muted leading-relaxed mb-5">
+                Ideal for budget-conscious committees that dislike recurring monthly fees but want a trusted technician already onboarded when a snag hits.
+              </p>
+              <ul class="space-y-3 text-sm text-ink-muted mb-7">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-terracotta font-bold mt-0.5">&#10003;</span>
+                  <span><strong>15-Minute Increments:</strong> Draw down your 5-hour bank only when you actually need urgent troubleshooting, quick tweaks, or volunteer coaching.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-terracotta font-bold mt-0.5">&#10003;</span>
+                  <span><strong>Pre-Onboarded Speed:</strong> Because your logins, DNS, and backups are already documented on file, there’s zero setup delay in a crunch.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-terracotta font-bold mt-0.5">&#10003;</span>
+                  <span><strong>Clear Time Logs:</strong> Receive a simple balance summary after every request so your treasurer always knows where things stand.</span>
+                </li>
+              </ul>
+            </div>
+
+            <button type="button" onclick="selectPackageAndScroll('On-Call Option B: Pre-Paid 5-Hour Flex Support Bank ($450–$550 AUD)')" class="w-full py-3 px-4 rounded-xl bg-sand text-ink font-medium text-sm border border-stoneborder hover:border-forest hover:bg-forest hover:text-linen transition-colors">
+              Request a 5-Hour Support Bank
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. How I Work & About Grace -->
+    <section id="how-i-work" class="py-16 sm:py-24 border-b border-stoneborder">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+
+          <!-- About Grace Column -->
+          <div class="lg:col-span-5 bg-sand rounded-2xl border border-stoneborder p-7 sm:p-8">
+            <p class="text-xs font-semibold uppercase tracking-widest text-terracotta mb-2">About Grace</p>
+            <h2 class="font-serif text-2xl sm:text-3xl font-medium text-ink mb-4">
+              Calm, direct technical stewardship—not an agency pitch.
+            </h2>
+            <div class="space-y-4 text-sm sm:text-base text-ink-muted leading-relaxed">
+              <p>
+                Hi, I’m <strong class="text-ink font-semibold">Grace Villarino</strong>. Based in Australia, I operate as an independent sole trader with over 15 years of hands-on experience across web engineering, WordPress, static site architecture, DNS, and technical documentation.
+              </p>
+              <p>
+                I believe community organizations deserve the same technical reliability as major institutions—without bloated retainers, opaque jargon, or dependency on a single developer.
+              </p>
+              <p>
+                I work calmly and asynchronously, communicate in plain English, and leave every project cleaner and easier for your team to run than I found it.
+              </p>
+            </div>
+
+            <!-- Practical Credentials Strip -->
+            <div class="mt-6 pt-6 border-t border-stoneborder grid grid-cols-2 gap-4 text-xs">
+              <div>
+                <span class="block text-ink-subtle uppercase tracking-wider font-semibold">Business Structure</span>
+                <span class="text-ink font-medium mt-0.5 block">Australian Sole Trader (ABN)</span>
+              </div>
+              <div>
+                <span class="block text-ink-subtle uppercase tracking-wider font-semibold">GST Status</span>
+                <span class="text-ink font-medium mt-0.5 block">No GST Charged (&lt;$75k)</span>
+              </div>
+              <div>
+                <span class="block text-ink-subtle uppercase tracking-wider font-semibold">Billing Terms</span>
+                <span class="text-ink font-medium mt-0.5 block">Net 14 Days (Board Friendly)</span>
+              </div>
+              <div>
+                <span class="block text-ink-subtle uppercase tracking-wider font-semibold">Ownership</span>
+                <span class="text-ink font-medium mt-0.5 block">100% Client-Owned Assets</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4-Step Transparent Workflow -->
+          <div class="lg:col-span-7">
+            <p class="text-xs font-semibold uppercase tracking-widest text-terracotta mb-2">How I Work</p>
+            <h2 class="font-serif text-3xl sm:text-4xl font-medium text-ink tracking-tight mb-8">
+              Four calm, predictable steps from first chat to handover.
+            </h2>
+
+            <div class="space-y-6">
+              <div class="flex items-start gap-4 p-5 rounded-2xl bg-linen border border-stoneborder">
+                <div class="w-9 h-9 rounded-xl bg-forest text-linen font-serif font-semibold flex items-center justify-center shrink-0">
+                  1
+                </div>
+                <div>
+                  <h3 class="font-semibold text-base text-ink">Quick Site Check or 15-Minute Chat</h3>
+                  <p class="text-sm text-ink-muted mt-1 leading-relaxed">
+                    Share your website URL and what’s frustrating your team. I’ll review your site speed, email DNS, and setup—no sales pressure or obligation.
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4 p-5 rounded-2xl bg-linen border border-stoneborder">
+                <div class="w-9 h-9 rounded-xl bg-forest text-linen font-serif font-semibold flex items-center justify-center shrink-0">
+                  2
+                </div>
+                <div>
+                  <h3 class="font-semibold text-base text-ink">Fixed-Scope, Board-Ready Proposal</h3>
+                  <p class="text-sm text-ink-muted mt-1 leading-relaxed">
+                    You receive a concise 1-page summary outlining exact deliverables, fixed AUD pricing (with zero GST), and timeline—ready to share directly with your committee or treasurer.
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4 p-5 rounded-2xl bg-linen border border-stoneborder">
+                <div class="w-9 h-9 rounded-xl bg-forest text-linen font-serif font-semibold flex items-center justify-center shrink-0">
+                  3
+                </div>
+                <div>
+                  <h3 class="font-semibold text-base text-ink">Clean Implementation &amp; Plain-English Docs</h3>
+                  <p class="text-sm text-ink-muted mt-1 leading-relaxed">
+                    I take full backups first, complete the cleanup or build cleanly, and create step-by-step visual guides tailored specifically to your site.
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4 p-5 rounded-2xl bg-linen border border-stoneborder">
+                <div class="w-9 h-9 rounded-xl bg-forest text-linen font-serif font-semibold flex items-center justify-center shrink-0">
+                  4
+                </div>
+                <div>
+                  <h3 class="font-semibold text-base text-ink">Calm Ongoing Stewardship (Optional)</h3>
+                  <p class="text-sm text-ink-muted mt-1 leading-relaxed">
+                    Walk away with full ownership and documentation—or stay on a month-to-month Care Plan or 5-hour Flex Bank so you always have quiet backup.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ Accordion (Board & Treasurer Friendly) -->
+    <section id="faq" class="py-16 sm:py-24 bg-sand/50 border-b border-stoneborder">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-10">
+          <p class="text-xs font-semibold uppercase tracking-widest text-terracotta mb-2">Questions &amp; Governance</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-ink tracking-tight mb-3">
+            Common questions from boards, secretaries, and treasurers.
+          </h2>
+          <p class="text-base text-ink-muted">
+            Clear answers so you don’t have to chase details before your next committee meeting.
+          </p>
+        </div>
+
+        <div class="space-y-3" id="faq-accordion">
+          <!-- FAQ Item 1 -->
+          <div class="bg-linen rounded-2xl border border-stoneborder overflow-hidden">
+            <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-semibold text-ink hover:text-forest transition-colors" aria-expanded="true">
+              <span>Do you charge GST?</span>
+              <span class="faq-icon text-forest text-xl font-normal leading-none">&minus;</span>
+            </button>
+            <div class="faq-panel px-6 pb-5 text-sm text-ink-muted leading-relaxed">
+              No. As an Australian sole trader operating under the $75,000 annual turnover threshold, I am not registered for GST. You receive clean, ATO-compliant invoices showing my ABN with <strong>no 10% GST added</strong>—stretching your organization’s budget further.
+            </div>
+          </div>
+
+          <!-- FAQ Item 2 -->
+          <div class="bg-linen rounded-2xl border border-stoneborder overflow-hidden">
+            <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-semibold text-ink hover:text-forest transition-colors" aria-expanded="false">
+              <span>What happens when our committee or volunteers change?</span>
+              <span class="faq-icon text-forest text-xl font-normal leading-none">+</span>
+            </button>
+            <div class="faq-panel hidden px-6 pb-5 text-sm text-ink-muted leading-relaxed">
+              Volunteer turnover is the #1 reason community websites break or stall. I lock down layout templates so editors can’t accidentally break styling, organize all domain/hosting credentials on a clear handover sheet, and build custom visual “How-To” micro-guides so a brand-new volunteer can update events or board minutes in minutes.
+            </div>
+          </div>
+
+          <!-- FAQ Item 3 -->
+          <div class="bg-linen rounded-2xl border border-stoneborder overflow-hidden">
+            <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-semibold text-ink hover:text-forest transition-colors" aria-expanded="false">
+              <span>Are we locked into long contracts?</span>
+              <span class="faq-icon text-forest text-xl font-normal leading-none">+</span>
+            </button>
+            <div class="faq-panel hidden px-6 pb-5 text-sm text-ink-muted leading-relaxed">
+              Never. Monthly Care Plans are billed month-to-month and can be paused or cancelled anytime with 7 days’ notice. Your organization retains 100% ownership of your domain name, hosting accounts, content, and code from day one.
+            </div>
+          </div>
+
+          <!-- FAQ Item 4 -->
+          <div class="bg-linen rounded-2xl border border-stoneborder overflow-hidden">
+            <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-semibold text-ink hover:text-forest transition-colors" aria-expanded="false">
+              <span>Can you work with our existing hosting or donation tools?</span>
+              <span class="faq-icon text-forest text-xl font-normal leading-none">+</span>
+            </button>
+            <div class="faq-panel hidden px-6 pb-5 text-sm text-ink-muted leading-relaxed">
+              Yes. I regularly work across WordPress, SiteGround, VentraIP, WP Engine, Cloudflare, and static hosting setups—and integrate cleanly with Australian and international tools like GiveNow, Raisely, Stripe, Mailchimp, Buttondown, and Google Workspace.
+            </div>
+          </div>
+
+          <!-- FAQ Item 5 -->
+          <div class="bg-linen rounded-2xl border border-stoneborder overflow-hidden">
+            <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-semibold text-ink hover:text-forest transition-colors" aria-expanded="false">
+              <span>What payment terms do you offer for non-profit treasurers?</span>
+              <span class="faq-icon text-forest text-xl font-normal leading-none">+</span>
+            </button>
+            <div class="faq-panel hidden px-6 pb-5 text-sm text-ink-muted leading-relaxed">
+              I understand many community boards require two committee signatories to approve EFT payments. Standard invoices include <strong>Net 14-day payment terms</strong> with clear Australian BSB/Account and PayID details.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Interactive Enquiry / Free 5-Minute Site Check Form -->
+    <section id="enquire" class="relative overflow-hidden py-16 sm:py-24">
+      <div class="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
+        <div class="absolute inset-0 bg-dot-pattern opacity-40 [mask-image:radial-gradient(ellipse_at_center,black_20%,transparent_75%)]"></div>
+        <div class="absolute bottom-0 right-1/4 w-[380px] h-[380px] rounded-full bg-terracotta-tint/70 blur-3xl"></div>
+      </div>
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-linen rounded-3xl border border-stoneborder p-7 sm:p-11 shadow-sm">
+          <div class="max-w-2xl mb-8">
+            <p class="text-xs font-semibold uppercase tracking-widest text-terracotta mb-2">Start a Low-Pressure Conversation</p>
+            <h2 class="font-serif text-3xl sm:text-4xl font-medium text-ink tracking-tight mb-3">
+              Tell me about your organization and website.
+            </h2>
+            <p class="text-sm sm:text-base text-ink-muted leading-relaxed">
+              Not sure which package fits? Select <strong>Free 5-Minute Site Check</strong> below and share your website URL—I’ll reply within 1–2 business days with a plain-English note on what’s working well and any quick wins.
+            </p>
+          </div>
+
+          <!-- Enquiry Form -->
+          <form id="enquiry-form" class="space-y-6" novalidate>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="org-name" class="block text-sm font-medium text-ink mb-1.5">
+                  Organization or Group Name <span class="text-terracotta">*</span>
+                </label>
+                <input type="text" id="org-name" name="orgName" required placeholder="e.g. Adelaide Hills Tool Library"
+                  class="w-full px-4 py-3 rounded-xl bg-linen border border-stoneborder text-ink placeholder-ink-subtle/70 text-sm focus:outline-none focus:border-forest focus:ring-2 focus:ring-forest/15 transition-colors" />
+              </div>
+
+              <div>
+                <label for="contact-role" class="block text-sm font-medium text-ink mb-1.5">
+                  Your Name &amp; Role <span class="text-terracotta">*</span>
+                </label>
+                <input type="text" id="contact-role" name="contactRole" required placeholder="e.g. Sarah Chen, Secretary"
+                  class="w-full px-4 py-3 rounded-xl bg-linen border border-stoneborder text-ink placeholder-ink-subtle/70 text-sm focus:outline-none focus:border-forest focus:ring-2 focus:ring-forest/15 transition-colors" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="contact-email" class="block text-sm font-medium text-ink mb-1.5">
+                  Email Address <span class="text-terracotta">*</span>
+                </label>
+                <input type="email" id="contact-email" name="email" required placeholder="secretary@yourgroup.org.au"
+                  class="w-full px-4 py-3 rounded-xl bg-linen border border-stoneborder text-ink placeholder-ink-subtle/70 text-sm focus:outline-none focus:border-forest focus:ring-2 focus:ring-forest/15 transition-colors" />
+              </div>
+
+              <div>
+                <label for="website-url" class="block text-sm font-medium text-ink mb-1.5">
+                  Current Website URL <span class="text-ink-subtle font-normal">(optional)</span>
+                </label>
+                <input type="url" id="website-url" name="websiteUrl" placeholder="https://yourgroup.org.au"
+                  class="w-full px-4 py-3 rounded-xl bg-linen border border-stoneborder text-ink placeholder-ink-subtle/70 text-sm focus:outline-none focus:border-forest focus:ring-2 focus:ring-forest/15 transition-colors" />
+              </div>
+            </div>
+
+            <div>
+              <label for="package-select" class="block text-sm font-medium text-ink mb-1.5">
+                Package or Support Option
+              </label>
+              <select id="package-select" name="packageOption"
+                class="w-full px-4 py-3 rounded-xl bg-linen border border-stoneborder text-ink text-sm focus:outline-none focus:border-forest focus:ring-2 focus:ring-forest/15 transition-colors">
+                <option value="Free 5-Minute Site Check">Free 5-Minute Site Check (No obligation)</option>
+                <option value="Tier 1: Digital Health & Speed Tune-Up ($450–$650 AUD)">Tier 1: Digital Health &amp; Speed Tune-Up ($450–$650 AUD)</option>
+                <option value="Tier 2: Community Care & Volunteer Support ($95–$145 AUD/mo)">Tier 2: Community Care &amp; Volunteer Support ($95–$145 AUD/mo)</option>
+                <option value="Tier 3: Lightweight Community Hub Build ($1,800–$2,800 AUD)">Tier 3: Lightweight Community Hub Build ($1,800–$2,800 AUD)</option>
+                <option value="On-Call Option A: Priority Support Add-On (+$75–$120 AUD/mo)">On-Call Option A: Priority Support Add-On (+$75–$120 AUD/mo)</option>
+                <option value="On-Call Option B: Pre-Paid 5-Hour Flex Support Bank ($450–$550 AUD)">On-Call Option B: Pre-Paid 5-Hour Flex Support Bank ($450–$550 AUD)</option>
+                <option value="General Enquiry / Not Sure Yet">General Enquiry / Not Sure Yet</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="message-box" class="block text-sm font-medium text-ink mb-1.5">
+                What would make life easier for your team right now? <span class="text-terracotta">*</span>
+              </label>
+              <textarea id="message-box" name="message" rows="4" required placeholder="Tell me briefly about your site, upcoming committee changes, or any tech headaches you'd like solved..."
+                class="w-full px-4 py-3 rounded-xl bg-linen border border-stoneborder text-ink placeholder-ink-subtle/70 text-sm focus:outline-none focus:border-forest focus:ring-2 focus:ring-forest/15 transition-colors"></textarea>
+            </div>
+
+            <!-- Inline Validation Error Message Box (No alert() used) -->
+            <div id="form-error" class="hidden p-4 rounded-xl bg-terracotta-tint border border-terracotta/40 text-terracotta-dark text-sm font-medium" role="alert">
+              Please fill in your organization name, your name/role, a valid email address, and a brief note so I can reply properly.
+            </div>
+
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
+              <p class="text-xs text-ink-subtle">
+                Direct inbox &bull; Replies within 1–2 Australian business days.
+              </p>
+              <button type="submit" class="inline-flex items-center justify-center px-7 py-3.5 rounded-xl bg-forest text-linen font-medium text-sm hover:bg-forest-dark transition-colors shadow-sm">
+                Send Enquiry to Grace
+              </button>
+            </div>
+          </form>
+
+          <!-- Confirmation Panel (Shown on valid submit) -->
+          <div id="form-confirmation" class="hidden rounded-2xl bg-forest-tint border border-forest/25 p-6 sm:p-8" role="status">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-full bg-forest text-linen flex items-center justify-center shrink-0 font-bold">
+                &#10003;
+              </div>
+              <div>
+                <h3 class="font-serif text-2xl font-medium text-ink mb-2">
+                  Thank you, <span id="confirm-name">friend</span> — your note is ready.
+                </h3>
+                <p class="text-sm text-ink-muted leading-relaxed mb-4">
+                  I’ve noted your enquiry for <strong id="confirm-org" class="text-ink">your organization</strong> regarding <strong id="confirm-package" class="text-forest">your selected option</strong>. I’ll review your details and reply to <span id="confirm-email" class="underline">your email</span> within 1–2 business days.
+                </p>
+                <div class="flex flex-wrap items-center gap-3">
+                  <button type="button" id="reset-form-btn" class="px-4 py-2 rounded-xl bg-linen border border-stoneborder text-xs font-medium text-ink hover:border-forest transition-colors">
+                    Send another message
+                  </button>
+                  <button type="button" id="copy-summary-btn" class="px-4 py-2 rounded-xl bg-forest text-linen text-xs font-medium hover:bg-forest-dark transition-colors">
+                    Copy enquiry summary for your committee
+                  </button>
+                  <span id="copy-feedback" class="hidden text-xs font-medium text-forest">Copied to clipboard!</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 9. Footer -->
+  <footer class="bg-sand border-t border-stoneborder py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-stoneborder">
+
+        <!-- Footer Wordmark -->
+        <div>
+          <a href="index.html" class="inline-flex flex-col focus:outline-none">
+            <span class="font-fraunces font-semibold text-xl tracking-[-0.015em] text-ink">
+              Grace Villarino
+            </span>
+            <span class="font-sans font-semibold text-[10px] uppercase tracking-[0.12em] text-terracotta mt-0.5">
+              Digital Stewardship for Community &amp; Purpose
+            </span>
+          </a>
+          <p class="text-xs text-ink-muted mt-2.5 max-w-sm leading-relaxed">
+            Reliable, low-maintenance websites, technical care, and plain-English volunteer guides for Australian non-profits, co-ops, and community organisations.
+          </p>
+        </div>
+
+        <!-- Pathway Links -->
+        <div class="flex flex-wrap gap-x-7 gap-y-3 text-xs sm:text-sm font-medium text-ink-muted">
+          <a href="index.html" class="hover:text-forest transition-colors">Home</a>
+          <a href="/community" class="text-forest font-semibold transition-colors">Community &amp; NFPs</a>
+          <a href="/business" class="hover:text-forest transition-colors">Small Businesses</a>
+          <a href="/solopreneurs" class="hover:text-forest transition-colors">Solopreneurs</a>
+          <a href="/agencies" class="hover:text-forest transition-colors">Agencies</a>
+        </div>
+      </div>
+
+      <!-- Sole-Trader & Adelaide Timezone Metadata Strip -->
+      <div class="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-ink-subtle">
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+          <span>&copy; 2026 Grace Villarino</span>
+          <span>&bull;</span>
+          <span class="font-mono">ABN 23 627 351 943</span>
+          <span>&bull;</span>
+          <span>Adelaide, South Australia (<span class="font-mono">ACST/ACDT</span>)</span>
+        </div>
+        <span class="font-mono text-[11px]">Built light for the web &bull; Zero tracking scripts</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightweight Vanilla JavaScript (Zero External JS Dependencies) -->
+  <script>
+    // Mobile navigation toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIconOpen = document.getElementById('menu-icon-open');
+    const menuIconClose = document.getElementById('menu-icon-close');
+
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        menuIconOpen.classList.toggle('hidden');
+        menuIconClose.classList.toggle('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', String(!isOpen));
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          menuIconOpen.classList.remove('hidden');
+          menuIconClose.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+
+    // Package pre-selection helper & smooth scroll to enquiry form
+    function selectPackageAndScroll(packageLabel) {
+      const selectEl = document.getElementById('package-select');
+      const enquireSection = document.getElementById('enquire');
+      const formEl = document.getElementById('enquiry-form');
+      const confirmationEl = document.getElementById('form-confirmation');
+
+      if (formEl && confirmationEl && !confirmationEl.classList.contains('hidden')) {
+        confirmationEl.classList.add('hidden');
+        formEl.classList.remove('hidden');
+      }
+
+      if (selectEl) {
+        for (let i = 0; i < selectEl.options.length; i++) {
+          if (selectEl.options[i].value === packageLabel) {
+            selectEl.selectedIndex = i;
+            break;
+          }
+        }
+      }
+
+      if (enquireSection) {
+        enquireSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        setTimeout(() => {
+          const orgInput = document.getElementById('org-name');
+          if (orgInput) orgInput.focus({ preventScroll: true });
+        }, 450);
+      }
+    }
+
+    // FAQ Accordion logic
+    document.querySelectorAll('.faq-toggle').forEach((button) => {
+      button.addEventListener('click', () => {
+        const panel = button.nextElementSibling;
+        const icon = button.querySelector('.faq-icon');
+        const isExpanded = button.getAttribute('aria-expanded') === 'true';
+
+        button.setAttribute('aria-expanded', String(!isExpanded));
+        if (panel) panel.classList.toggle('hidden');
+        if (icon) icon.textContent = isExpanded ? '+' : '\u2212';
+      });
+    });
+
+    // Interactive Enquiry Form submission & clipboard summary
+    const enquiryForm = document.getElementById('enquiry-form');
+    const formError = document.getElementById('form-error');
+    const formConfirmation = document.getElementById('form-confirmation');
+    const resetFormBtn = document.getElementById('reset-form-btn');
+    const copySummaryBtn = document.getElementById('copy-summary-btn');
+    const copyFeedback = document.getElementById('copy-feedback');
+
+    let lastSubmittedSummary = '';
+
+    if (enquiryForm) {
+      enquiryForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const orgName = document.getElementById('org-name').value.trim();
+        const contactRole = document.getElementById('contact-role').value.trim();
+        const email = document.getElementById('contact-email').value.trim();
+        const websiteUrl = document.getElementById('website-url').value.trim();
+        const packageOption = document.getElementById('package-select').value;
+        const message = document.getElementById('message-box').value.trim();
+
+        const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+        if (!orgName || !contactRole || !emailValid || !message) {
+          formError.classList.remove('hidden');
+          return;
+        }
+
+        formError.classList.add('hidden');
+
+        // Populate confirmation UI
+        document.getElementById('confirm-name').textContent = contactRole.split(',')[0];
+        document.getElementById('confirm-org').textContent = orgName;
+        document.getElementById('confirm-package').textContent = packageOption;
+        document.getElementById('confirm-email').textContent = email;
+
+        lastSubmittedSummary = [
+          'Enquiry to Grace Villarino (gracevillarino.com/community)',
+          `Organization: ${orgName}`,
+          `Contact: ${contactRole} (${email})`,
+          websiteUrl ? `Website: ${websiteUrl}` : null,
+          `Option Selected: ${packageOption}`,
+          `Notes: ${message}`
+        ].filter(Boolean).join('\n');
+
+        enquiryForm.classList.add('hidden');
+        formConfirmation.classList.remove('hidden');
+      });
+    }
+
+    if (resetFormBtn) {
+      resetFormBtn.addEventListener('click', () => {
+        enquiryForm.reset();
+        formConfirmation.classList.add('hidden');
+        enquiryForm.classList.remove('hidden');
+        copyFeedback.classList.add('hidden');
+      });
+    }
+
+    if (copySummaryBtn) {
+      copySummaryBtn.addEventListener('click', () => {
+        if (!lastSubmittedSummary) return;
+        const tempTextarea = document.createElement('textarea');
+        tempTextarea.value = lastSubmittedSummary;
+        tempTextarea.setAttribute('readonly', '');
+        tempTextarea.style.position = 'absolute';
+        tempTextarea.style.left = '-9999px';
+        document.body.appendChild(tempTextarea);
+        tempTextarea.select();
+        try {
+          document.execCommand('copy');
+          copyFeedback.classList.remove('hidden');
+          setTimeout(() => copyFeedback.classList.add('hidden'), 3000);
+        } catch (err) {
+          // Graceful fallback if copy is blocked
+        }
+        document.body.removeChild(tempTextarea);
+      });
+    }
+  </script>
 </body>
 </html>
