@@ -1007,7 +1007,7 @@
     let lastSubmittedSummary = '';
 
     if (enquiryForm) {
-      enquiryForm.addEventListener('submit', (e) => {
+      enquiryForm.addEventListener('submit', async (e) => {
         e.preventDefault();
 
         const orgName = document.getElementById('org-name').value.trim();
@@ -1020,29 +1020,67 @@
         const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 
         if (!orgName || !contactRole || !emailValid || !message) {
+          formError.textContent = 'Please complete all required fields with a valid email address.';
           formError.classList.remove('hidden');
           return;
         }
 
         formError.classList.add('hidden');
 
-        // Populate confirmation UI
-        document.getElementById('confirm-name').textContent = contactRole.split(',')[0];
-        document.getElementById('confirm-org').textContent = orgName;
-        document.getElementById('confirm-package').textContent = packageOption;
-        document.getElementById('confirm-email').textContent = email;
+        const submitBtn = enquiryForm.querySelector('button[type="submit"]');
+        const originalBtnText = submitBtn ? submitBtn.textContent : '';
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Sending...';
+          submitBtn.classList.add('opacity-70', 'cursor-not-allowed');
+        }
 
-        lastSubmittedSummary = [
-          'Enquiry to Grace Villarino (gracevillarino.com/community)',
-          `Organization: ${orgName}`,
-          `Contact: ${contactRole} (${email})`,
-          websiteUrl ? `Website: ${websiteUrl}` : null,
-          `Option Selected: ${packageOption}`,
-          `Notes: ${message}`
-        ].filter(Boolean).join('\n');
+        try {
+          const response = await fetch('/api/enquire', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              orgName,
+              contactRole,
+              email,
+              websiteUrl,
+              packageOption,
+              message
+            })
+          });
 
-        enquiryForm.classList.add('hidden');
-        formConfirmation.classList.remove('hidden');
+          const result = await response.json().catch(() => ({}));
+          if (!response.ok || !result.ok) {
+            throw new Error(result.error || 'Unable to send enquiry right now. Please try again.');
+          }
+
+          // Populate confirmation UI
+          document.getElementById('confirm-name').textContent = contactRole.split(',')[0];
+          document.getElementById('confirm-org').textContent = orgName;
+          document.getElementById('confirm-package').textContent = packageOption;
+          document.getElementById('confirm-email').textContent = email;
+
+          lastSubmittedSummary = [
+            'Enquiry to Grace Villarino (gracevillarino.com/community)',
+            `Organization: ${orgName}`,
+            `Contact: ${contactRole} (${email})`,
+            websiteUrl ? `Website: ${websiteUrl}` : null,
+            `Option Selected: ${packageOption}`,
+            `Notes: ${message}`
+          ].filter(Boolean).join('\n');
+
+          enquiryForm.classList.add('hidden');
+          formConfirmation.classList.remove('hidden');
+        } catch (err) {
+          formError.textContent = err.message || 'Unable to send enquiry right now. Please try again.';
+          formError.classList.remove('hidden');
+        } finally {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = originalBtnText;
+            submitBtn.classList.remove('opacity-70', 'cursor-not-allowed');
+          }
+        }
       });
     }
 

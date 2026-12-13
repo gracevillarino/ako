@@ -1,13 +1,21 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "website",
+  "main": "src/worker.js",
   "compatibility_date": "2026-07-10",
   "observability": {
     "enabled": true
   },
   "assets": {
-    "directory": "."
+    "directory": ".",
+    "binding": "ASSETS"
   },
+  "send_email": [
+    {
+      "name": "EMAIL",
+      "destination_address": "me@gracevillarino.com"
+    }
+  ],
   "compatibility_flags": [
     "nodejs_compat"
   ]
