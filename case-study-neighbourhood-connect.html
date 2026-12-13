@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en-AU" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Case Study: Neighbourhood Connect Website Redesign — Grace Villarino</title>
+  <meta name="description" content="A volunteer WordPress and Elementor redesign for Neighbourhood Connect, a national Australian charity: new design, backend cleanup, security, SEO and handover guides so a volunteer team can run the site themselves." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Fraunces:opsz,SOFT,wght@9..144,50,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            linen: '#FAF9F6',
+            sand: '#F2EFE9',
+            forest: { DEFAULT: '#1E4638', dark: '#153328', light: '#2B5E4C', tint: '#EBF1EE' },
+            terracotta: { DEFAULT: '#C06C47', dark: '#A35634', tint: '#F9EFEA' },
+            ink: { DEFAULT: '#1F2421', muted: '#4E5752', subtle: '#6E7772' },
+            stoneborder: '#E2DDD3'
+          },
+          fontFamily: {
+            serif: ['Newsreader', 'Georgia', 'serif'],
+            fraunces: ['Fraunces', 'Georgia', 'serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-linen text-ink font-sans antialiased selection:bg-forest selection:text-linen">
+
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-forest focus:text-linen focus:px-4 focus:py-2 focus:rounded-lg focus:text-sm focus:font-medium">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-linen/95 backdrop-blur-sm border-b border-stoneborder">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="group flex flex-col focus:outline-none">
+          <span class="font-fraunces text-xl sm:text-2xl font-semibold tracking-[-0.015em] leading-tight text-ink group-hover:text-forest transition-colors">Grace Villarino</span>
+          <span class="font-sans font-semibold text-[10px] sm:text-[11px] uppercase tracking-[0.12em] text-terracotta mt-1">Digital Stewardship for Community &amp; Purpose</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-ink-muted" aria-label="Primary Navigation">
+          <a href="#challenge" class="hover:text-forest transition-colors py-2">The Challenge</a>
+          <a href="#what-i-did" class="hover:text-forest transition-colors py-2">What I Did</a>
+          <a href="#before-after" class="hover:text-forest transition-colors py-2">Before &amp; After</a>
+          <a href="#result" class="hover:text-forest transition-colors py-2">Result</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="https://www.gracevillarino.com/#enquire" class="inline-flex items-center justify-center px-4 py-2.5 sm:px-5 rounded-xl bg-forest text-linen text-sm font-medium hover:bg-forest-dark transition-colors shadow-sm">Start a Conversation</a>
+          <button id="mobile-menu-btn" type="button" class="md:hidden p-2.5 rounded-xl border border-stoneborder text-ink hover:bg-sand transition-colors" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle Menu">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path id="menu-icon-open" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+              <path id="menu-icon-close" class="hidden" stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" class="hidden md:hidden pb-5 pt-2 border-t border-stoneborder flex flex-col gap-2 text-sm font-medium text-ink-muted" aria-label="Mobile Navigation">
+        <a href="#challenge" class="mobile-nav-link px-3 py-2.5 rounded-lg hover:bg-sand hover:text-forest">The Challenge</a>
+        <a href="#what-i-did" class="mobile-nav-link px-3 py-2.5 rounded-lg hover:bg-sand hover:text-forest">What I Did</a>
+        <a href="#before-after" class="mobile-nav-link px-3 py-2.5 rounded-lg hover:bg-sand hover:text-forest">Before &amp; After</a>
+        <a href="#result" class="mobile-nav-link px-3 py-2.5 rounded-lg hover:bg-sand hover:text-forest">Result</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- Hero -->
+    <section class="pt-12 pb-16 sm:pt-20 sm:pb-20 border-b border-stoneborder">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <a href="/community" class="inline-flex items-center gap-2 text-sm font-medium text-forest hover:text-forest-dark mb-6">&larr; Community &amp; NFPs</a>
+
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sand border border-stoneborder text-xs sm:text-sm font-medium text-forest mb-6 ml-0 sm:ml-4">
+          <span class="w-2 h-2 rounded-full bg-terracotta"></span>
+          <span>Case Study &bull; Volunteer Project &bull; 2020–2021</span>
+        </div>
+
+        <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.4rem] font-medium tracking-tight text-ink leading-[1.12] max-w-4xl mb-6">
+          A national charity’s website, rebuilt so a volunteer team can run it themselves.
+        </h1>
+
+        <p class="text-lg sm:text-xl text-ink-muted leading-relaxed max-w-3xl mb-10">
+          Neighbourhood Connect helps people across Australia start neighbourhood groups. I redesigned and rebuilt its WordPress site with a cleaner layout, a tidier and more secure backend, and an Elementor setup the team could edit without a developer.
+        </p>
+
+        <!-- Project facts -->
+        <dl class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-8 border-t border-stoneborder">
+          <div class="p-4 rounded-2xl bg-sand/60 border border-stoneborder/70">
+            <dt class="text-xs font-semibold uppercase tracking-wider text-ink-subtle mb-1">Client</dt>
+            <dd class="text-sm font-medium text-ink">Neighbourhood Connect, national not-for-profit</dd>
+          </div>
+          <div class="p-4 rounded-2xl bg-sand/60 border border-stoneborder/70">
+            <dt class="text-xs font-semibold uppercase tracking-wider text-ink-subtle mb-1">My role</dt>
+            <dd class="text-sm font-medium text-ink">Volunteer web developer</dd>
+          </div>
+          <div class="p-4 rounded-2xl bg-sand/60 border border-stoneborder/70">
+            <dt class="text-xs font-semibold uppercase tracking-wider text-ink-subtle mb-1">Timeline</dt>
+            <dd class="text-sm font-medium text-ink font-mono">Feb 2020 – Feb 2021</dd>
+          </div>
+          <div class="p-4 rounded-2xl bg-sand/60 border border-stoneborder/70">
+            <dt class="text-xs font-semibold uppercase tracking-wider text-ink-subtle mb-1">Stack</dt>
+            <dd class="text-sm font-medium text-ink">WordPress &bull; Elementor</dd>
+          </div>
+        </dl>
+
+        <p class="mt-6 text-sm text-ink-muted">
+          Services: website redesign, WordPress rebuild, backend cleanup, security, performance, SEO and migration.
+          <a href="https://www.neighbourhoodconnect.org.au/" target="_blank" rel="noopener" class="font-medium text-forest underline underline-offset-4 hover:text-forest-dark">Visit neighbourhoodconnect.org.au</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Challenge -->
+    <section id="challenge" class="py-16 sm:py-24 bg-sand/50 border-b border-stoneborder">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <p class="text-xs font-semibold uppercase tracking-widest text-terracotta mb-2">The Challenge</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-ink tracking-tight mb-4">A volunteer team with no budget and a six-year-old site.</h2>
+          <p class="text-base sm:text-lg text-ink-muted leading-relaxed mb-5">
+            Neighbourhood Connect is run entirely by volunteers, with a project team spread across six states and territories and no funding. Its website had to explain the project and make it easy to start or join a local group.
+          </p>
+          <p class="text-base sm:text-lg text-ink-muted leading-relaxed">
+            The old site ran on an off-the-shelf news theme. Dense blocks of text, a plain text header and a seven-item menu with a search bar made it hard for visitors to find where to begin, and six years of changes had left the backend cluttered. The team also needed to update content themselves, without a developer on call.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- What I did -->
+    <section id="what-i-did" class="py-16 sm:py-24 border-b border-stoneborder">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-12">
+          <p class="text-xs font-semibold uppercase tracking-widest text-terracotta mb-2">What I Did</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-ink tracking-tight">Design, editing and the backend, handled together.</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <article class="bg-linen p-7 rounded-2xl border border-stoneborder">
+            <h3 class="font-serif text-2xl font-medium text-ink mb-4">Design &amp; content</h3>
+            <ul class="space-y-3 text-sm text-ink-muted">
+              <li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>New homepage layout, with simplified navigation and menu structure</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Rebuilt inner pages (About, How it works, Resources, Contact) plus new sections for news, stories and downloads</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Consistent logo, colours and fonts, with mobile-responsive layouts</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Clear calls to action for starting a group, joining a group and getting in touch</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Content edits and reorganisation, and optimised images</span></li>
+            </ul>
+          </article>
+
+          <article class="bg-linen p-7 rounded-2xl border border-stoneborder">
+            <h3 class="font-serif text-2xl font-medium text-ink mb-4">Elementor &amp; editing</h3>
+            <ul class="space-y-3 text-sm text-ink-muted">
+              <li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Every page rebuilt in Elementor with reusable templates and global colours and fonts</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>New header and footer</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Editor restrictions, so volunteers can update content without breaking the layout</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Handover notes and quick how-to guides for the team</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Ongoing support as questions came up</span></li>
+            </ul>
+          </article>
+
+          <article class="bg-linen p-7 rounded-2xl border border-stoneborder">
+            <h3 class="font-serif text-2xl font-medium text-ink mb-4">Backend, security &amp; performance</h3>
+            <ul class="space-y-3 text-sm text-ink-muted">
+              <li class="flex items-start gap-2.5"><span class="text-terracotta font-bold mt-0.5">&#10003;</span><span>Removed outdated plugins and themes, updated WordPress core, plugins and theme, and cleared old and duplicate content, media and drafts</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-terracotta font-bold mt-0.5">&#10003;</span><span>Cleaned up user accounts and permissions</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-terracotta font-bold mt-0.5">&#10003;</span><span>Faster pages through caching and image compression</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-terracotta font-bold mt-0.5">&#10003;</span><span>Security hardening: security plugin, backups and login protection</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-terracotta font-bold mt-0.5">&#10003;</span><span>SEO basics: page titles, meta descriptions, sitemap and redirects from old URLs</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-terracotta font-bold mt-0.5">&#10003;</span><span>Fixed broken links, errors and SSL/HTTPS issues, handled migration, hosting and domain changes, and set up Google Analytics</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Before & After -->
+    <section id="before-after" class="py-16 sm:py-24 bg-sand/60 border-b border-stoneborder">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-12">
+          <p class="text-xs font-semibold uppercase tracking-widest text-terracotta mb-2">Before &amp; After</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-ink tracking-tight mb-4">From a text-heavy news theme to a clear first step.</h2>
+          <p class="text-base sm:text-lg text-ink-muted leading-relaxed">Scroll inside each frame to see the full home page.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-7">
+          <figure>
+            <div class="rounded-2xl border border-stoneborder bg-linen overflow-hidden">
+              <div class="h-[560px] overflow-y-auto" tabindex="0" role="region" aria-label="Scrollable screenshot of the 2020 home page">
+                <img src="assets/neighbourhood-connect-before-2020.jpg" alt="Neighbourhood Connect home page in 2020: a green text-heavy layout with a seven-item menu, search bar, grey testimonial boxes and a dark newsletter footer." class="w-full h-auto block" loading="lazy" width="1400" height="2860" />
+              </div>
+            </div>
+            <figcaption class="mt-3 text-sm text-ink-muted"><strong class="text-ink">Before (2020):</strong> long blocks of text on a news theme, seven menu items, no clear first step.</figcaption>
+          </figure>
+
+          <figure>
+            <div class="rounded-2xl border border-stoneborder bg-linen overflow-hidden">
+              <div class="h-[560px] overflow-y-auto" tabindex="0" role="region" aria-label="Scrollable screenshot of the 2021 home page">
+                <img src="assets/neighbourhood-connect-after-2021.jpg" alt="Neighbourhood Connect home page in 2021: a branded header with simplified navigation, prominent calls to start a group and get e-news, an orange donation banner, and a welcoming hero with a community group photo." class="w-full h-auto block" loading="lazy" width="2940" height="5466" />
+              </div>
+            </div>
+            <figcaption class="mt-3 text-sm text-ink-muted"><strong class="text-ink">After (2021):</strong> a branded homepage with clearer navigation, prominent calls to action and a welcoming community focused hero.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Result -->
+    <section id="result" class="py-16 sm:py-24 border-b border-stoneborder">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <p class="text-xs font-semibold uppercase tracking-widest text-terracotta mb-2">The Result</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-ink tracking-tight mb-4">A clean, mobile-friendly site the team could keep current.</h2>
+          <p class="text-base sm:text-lg text-ink-muted leading-relaxed">
+            Neighbourhood Connect ended the project with a modern site that presents the organisation well, a tidy and secure backend, and the how-to guides to keep it up to date themselves, with no ongoing developer needed.
+          </p>
+        </div>
+
+        <div class="mt-12 bg-forest-tint border border-forest/25 rounded-2xl p-7 sm:p-9 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+          <div class="max-w-xl">
+            <h3 class="font-serif text-2xl font-medium text-ink mb-2">Run a volunteer-led organisation?</h3>
+            <p class="text-sm text-ink-muted leading-relaxed">I help Australian non-profits, co-ops and community groups keep their websites fast, secure and easy for any committee member to update.</p>
+          </div>
+          <a href="https://www.gracevillarino.com/#enquire" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-forest text-linen font-medium text-base hover:bg-forest-dark transition-colors shadow-sm shrink-0">Start a Conversation</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-sand border-t border-stoneborder py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-stoneborder">
+        <div>
+          <a href="index.html" class="inline-flex flex-col focus:outline-none">
+            <span class="font-fraunces font-semibold text-xl tracking-[-0.015em] text-ink">Grace Villarino</span>
+            <span class="font-sans font-semibold text-[10px] uppercase tracking-[0.12em] text-terracotta mt-0.5">Digital Stewardship for Community &amp; Purpose</span>
+          </a>
+          <p class="text-xs text-ink-muted mt-2.5 max-w-sm leading-relaxed">Reliable, low-maintenance websites, technical care, and plain-English volunteer guides for Australian non-profits, co-ops, and community organisations.</p>
+        </div>
+        <div class="flex flex-wrap gap-x-7 gap-y-3 text-xs sm:text-sm font-medium text-ink-muted">
+          <a href="index.html" class="hover:text-forest transition-colors">Home</a>
+          <a href="/community" class="text-forest font-semibold transition-colors">Community &amp; NFPs</a>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-ink-subtle">
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+          <span>&copy; 2026 Grace Villarino</span>
+          <span>&bull;</span>
+          <span class="font-mono">ABN 23 627 351 943</span>
+          <span>&bull;</span>
+          <span>Adelaide, South Australia (<span class="font-mono">ACST/ACDT</span>)</span>
+        </div>
+        <span class="font-mono text-[11px]">Built light for the web &bull; Zero tracking scripts</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('menu-icon-open');
+    const iconClose = document.getElementById('menu-icon-close');
+    function setMenu(open) {
+      menu.classList.toggle('hidden', !open);
+      iconOpen.classList.toggle('hidden', open);
+      iconClose.classList.toggle('hidden', !open);
+      btn.setAttribute('aria-expanded', String(open));
+    }
+    if (btn && menu) {
+      btn.addEventListener('click', () => setMenu(menu.classList.contains('hidden')));
+      document.querySelectorAll('.mobile-nav-link').forEach((l) => l.addEventListener('click', () => setMenu(false)));
+    }
+  </script>
+</body>
+</html>

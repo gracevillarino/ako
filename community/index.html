@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en-AU" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Community &amp; NFP Case Studies — Grace Villarino</title>
+  <meta name="description" content="Case studies of reliable, low-maintenance websites and digital stewardship for Australian non-profits, marine conservation, and community organisations." />
+
+  <!-- Google Fonts: Fraunces (wordmark), Newsreader (headings), Plus Jakarta Sans (body), JetBrains Mono (figures) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Fraunces:opsz,SOFT,wght@9..144,50,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            linen: '#FAF9F6',
+            sand: '#F2EFE9',
+            forest: {
+              DEFAULT: '#1E4638',
+              dark: '#153328',
+              light: '#2B5E4C',
+              tint: '#EBF1EE'
+            },
+            terracotta: {
+              DEFAULT: '#C06C47',
+              dark: '#A35634',
+              tint: '#F9EFEA'
+            },
+            ink: {
+              DEFAULT: '#1F2421',
+              muted: '#4E5752',
+              subtle: '#6E7772'
+            },
+            stoneborder: '#E2DDD3'
+          },
+          fontFamily: {
+            serif: ['Newsreader', 'Georgia', 'serif'],
+            fraunces: ['Fraunces', 'Georgia', 'serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    .bg-dot-pattern {
+      background-image: radial-gradient(rgba(30, 70, 56, 0.08) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    .bg-topo-pattern {
+      background-image: url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 60c20-18 40-18 60 0s40 18 60 0M0 30c20-18 40-18 60 0s40 18 60 0M0 90c20-18 40-18 60 0s40 18 60 0' fill='none' stroke='%231E4638' stroke-width='0.75' stroke-opacity='0.055'/%3E%3C/svg%3E");
+      background-size: 120px 120px;
+    }
+    .card-elevated {
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease;
+    }
+    .card-elevated:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px -8px rgba(30, 70, 56, 0.08), 0 4px 10px -4px rgba(192, 108, 71, 0.05);
+      border-color: rgba(30, 70, 56, 0.28);
+    }
+    .nav-link-underline {
+      position: relative;
+    }
+    .nav-link-underline::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 4px;
+      width: 100%;
+      height: 1.5px;
+      background-color: #C06C47;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.25s ease;
+    }
+    .nav-link-underline:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+  </style>
+</head>
+<body class="bg-linen text-ink font-sans antialiased selection:bg-forest selection:text-linen">
+
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-forest focus:text-linen focus:px-4 focus:py-2 focus:rounded-lg focus:text-sm focus:font-medium">
+    Skip to main content
+  </a>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-linen/95 backdrop-blur-sm border-b border-stoneborder">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="/" class="group flex flex-col focus:outline-none">
+          <span class="font-fraunces text-xl sm:text-2xl font-semibold tracking-[-0.015em] leading-tight text-ink group-hover:text-forest transition-colors">
+            Grace Villarino
+          </span>
+          <span class="font-sans font-semibold text-[10px] sm:text-[11px] uppercase tracking-[0.12em] text-terracotta mt-1">
+            Digital Stewardship for Community &amp; Purpose
+          </span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-ink-muted" aria-label="Primary Navigation">
+          <a href="/#who-its-for" class="nav-link-underline hover:text-forest transition-colors py-2">Who It’s For</a>
+          <a href="/#packages" class="nav-link-underline hover:text-forest transition-colors py-2">Packages</a>
+          <a href="/#on-call" class="nav-link-underline hover:text-forest transition-colors py-2">On-Call Options</a>
+          <a href="/community/" class="nav-link-underline text-forest font-semibold py-2">Case Studies</a>
+          <a href="/#faq" class="nav-link-underline hover:text-forest transition-colors py-2">FAQ</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="/#enquire" class="inline-flex items-center justify-center px-4 py-2.5 sm:px-5 rounded-xl bg-forest text-linen text-sm font-medium hover:bg-forest-dark transition-colors shadow-sm">
+            Start a Conversation
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="relative overflow-hidden pt-14 pb-16 sm:pt-20 sm:pb-20 border-b border-stoneborder">
+      <div class="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
+        <div class="absolute inset-0 bg-dot-pattern opacity-60 [mask-image:radial-gradient(ellipse_at_top_right,black_30%,transparent_75%)]"></div>
+        <div class="absolute -top-24 -right-24 w-[420px] h-[420px] rounded-full bg-forest-tint/70 blur-3xl"></div>
+        <div class="absolute top-36 -left-24 w-[340px] h-[340px] rounded-full bg-terracotta-tint/80 blur-3xl"></div>
+      </div>
+
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sand border border-stoneborder text-xs sm:text-sm font-medium text-forest mb-6">
+          <span class="w-2 h-2 rounded-full bg-terracotta"></span>
+          <span>Community &amp; Non-Profit Case Studies</span>
+        </div>
+
+        <h1 class="font-serif text-4xl sm:text-5xl font-medium tracking-tight text-ink leading-[1.12] max-w-3xl mb-5">
+          Real-world digital stewardship for purpose-driven teams.
+        </h1>
+
+        <p class="text-lg text-ink-muted leading-relaxed max-w-2xl">
+          How Australian non-profits, marine conservation educators, and community-led initiatives simplified their websites, empowered volunteers, and built lasting digital foundations.
+        </p>
+      </div>
+    </section>
+
+    <!-- Case Studies Grid -->
+    <section class="relative overflow-hidden py-16 sm:py-24 bg-sand/50 border-b border-stoneborder">
+      <div class="pointer-events-none absolute inset-0 bg-topo-pattern opacity-80" aria-hidden="true"></div>
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-7">
+
+          <!-- Case Study 1: Experiencing Marine Sanctuaries -->
+          <article class="card-elevated bg-linen rounded-2xl border border-stoneborder p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-5">
+                <span class="inline-block px-2.5 py-1 rounded-lg bg-forest-tint text-forest text-xs font-semibold">Marine Conservation</span>
+                <span class="font-mono text-xs text-ink-subtle">01</span>
+              </div>
+              <h2 class="font-serif text-2xl font-medium text-ink mb-3">
+                Experiencing Marine Sanctuaries
+              </h2>
+              <p class="text-sm text-ink-muted leading-relaxed mb-6">
+                Supporting South Australia’s volunteer-powered marine education charity with dependable booking flows, clear program pages, and low-stress site stewardship.
+              </p>
+            </div>
+            <div class="pt-5 border-t border-stoneborder">
+              <a href="/case-study-experiencing-marine-sanctuaries.html" class="inline-flex items-center gap-2 text-sm font-semibold text-forest hover:text-terracotta transition-colors">
+                <span>Read Case Study</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Case Study 2: Message in a Teacup -->
+          <article class="card-elevated bg-linen rounded-2xl border border-stoneborder p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-5">
+                <span class="inline-block px-2.5 py-1 rounded-lg bg-terracotta-tint text-terracotta-dark text-xs font-semibold">Social Enterprise</span>
+                <span class="font-mono text-xs text-ink-subtle">02</span>
+              </div>
+              <h2 class="font-serif text-2xl font-medium text-ink mb-3">
+                Message in a Teacup
+              </h2>
+              <p class="text-sm text-ink-muted leading-relaxed mb-6">
+                Crafting a warm, approachable online home for thoughtful gifting and community storytelling—built to be fast, calm, and simple to update.
+              </p>
+            </div>
+            <div class="pt-5 border-t border-stoneborder">
+              <a href="/case-study-message-in-a-teacup.html" class="inline-flex items-center gap-2 text-sm font-semibold text-forest hover:text-terracotta transition-colors">
+                <span>Read Case Study</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Case Study 3: Neighbourhood Connect -->
+          <article class="card-elevated bg-linen rounded-2xl border border-stoneborder p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-5">
+                <span class="inline-block px-2.5 py-1 rounded-lg bg-forest-tint text-forest text-xs font-semibold">Community Network</span>
+                <span class="font-mono text-xs text-ink-subtle">03</span>
+              </div>
+              <h2 class="font-serif text-2xl font-medium text-ink mb-3">
+                Neighbourhood Connect
+              </h2>
+              <p class="text-sm text-ink-muted leading-relaxed mb-6">
+                Transforming a cluttered legacy site into an inviting, accessible hub that helps Australians build local neighbourhood connections and street groups.
+              </p>
+            </div>
+            <div class="pt-5 border-t border-stoneborder">
+              <a href="/case-study-neighbourhood-connect.html" class="inline-flex items-center gap-2 text-sm font-semibold text-forest hover:text-terracotta transition-colors">
+                <span>Read Case Study</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- CTA Banner -->
+        <div class="mt-14 p-8 sm:p-10 rounded-2xl bg-linen border border-stoneborder flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div>
+            <h3 class="font-serif text-2xl font-medium text-ink mb-2">
+              Want a calmer, more reliable website for your team?
+            </h3>
+            <p class="text-sm sm:text-base text-ink-muted max-w-xl">
+              Start with a free 5-minute site check or explore fixed-scope packages designed for community boards.
+            </p>
+          </div>
+          <a href="/#enquire" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-forest text-linen text-sm font-medium hover:bg-forest-dark transition-colors shadow-sm shrink-0">
+            Start a Conversation
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-sand border-t border-stoneborder py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-stoneborder">
+        <div>
+          <a href="/" class="inline-flex flex-col focus:outline-none">
+            <span class="font-fraunces font-semibold text-xl tracking-[-0.015em] text-ink">
+              Grace Villarino
+            </span>
+            <span class="font-sans font-semibold text-[10px] uppercase tracking-[0.12em] text-terracotta mt-0.5">
+              Digital Stewardship for Community &amp; Purpose
+            </span>
+          </a>
+          <p class="text-xs text-ink-muted mt-2.5 max-w-sm leading-relaxed">
+            Reliable, low-maintenance websites, technical care, and plain-English volunteer guides for Australian non-profits, co-ops, and community organisations.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-x-7 gap-y-3 text-xs sm:text-sm font-medium text-ink-muted">
+          <a href="/" class="hover:text-forest transition-colors">Home</a>
+          <a href="/community/" class="text-forest font-semibold transition-colors">Community &amp; NFPs</a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-ink-subtle">
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+          <span>&copy; 2026 Grace Villarino</span>
+          <span>&bull;</span>
+          <span class="font-mono">ABN 23 627 351 943</span>
+          <span>&bull;</span>
+          <span>Adelaide, South Australia (<span class="font-mono">ACST/ACDT</span>)</span>
+        </div>
+        <span class="font-mono text-[11px]">Built light for the web &bull; Zero tracking scripts</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

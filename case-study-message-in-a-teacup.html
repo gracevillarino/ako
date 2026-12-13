@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en-AU" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Case Study: Message in a Teacup Website Build — Grace Villarino</title>
+  <meta name="description" content="A custom WordPress build for Message in a Teacup, a community kindness project: a searchable teacup finder (Toolset Types and Elementor Pro), Gravity Forms for finds, tag downloads, e-cards and workshop enquiries, and a recorded walkthrough for the team." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Fraunces:opsz,SOFT,wght@9..144,50,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            linen: '#FAF9F6',
+            sand: '#F2EFE9',
+            forest: { DEFAULT: '#1E4638', dark: '#153328', light: '#2B5E4C', tint: '#EBF1EE' },
+            terracotta: { DEFAULT: '#C06C47', dark: '#A35634', tint: '#F9EFEA' },
+            ink: { DEFAULT: '#1F2421', muted: '#4E5752', subtle: '#6E7772' },
+            stoneborder: '#E2DDD3'
+          },
+          fontFamily: {
+            serif: ['Newsreader', 'Georgia', 'serif'],
+            fraunces: ['Fraunces', 'Georgia', 'serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-linen text-ink font-sans antialiased selection:bg-forest selection:text-linen">
+
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-forest focus:text-linen focus:px-4 focus:py-2 focus:rounded-lg focus:text-sm focus:font-medium">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-linen/95 backdrop-blur-sm border-b border-stoneborder">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="group flex flex-col focus:outline-none">
+          <span class="font-fraunces text-xl sm:text-2xl font-semibold tracking-[-0.015em] leading-tight text-ink group-hover:text-forest transition-colors">Grace Villarino</span>
+          <span class="font-sans font-semibold text-[10px] sm:text-[11px] uppercase tracking-[0.12em] text-terracotta mt-1">Digital Stewardship for Community &amp; Purpose</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-ink-muted" aria-label="Primary Navigation">
+          <a href="#brief" class="hover:text-forest transition-colors py-2">The Brief</a>
+          <a href="#what-i-built" class="hover:text-forest transition-colors py-2">What I Built</a>
+          <a href="#result" class="hover:text-forest transition-colors py-2">Result</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="https://www.gracevillarino.com/#enquire" class="inline-flex items-center justify-center px-4 py-2.5 sm:px-5 rounded-xl bg-forest text-linen text-sm font-medium hover:bg-forest-dark transition-colors shadow-sm">Start a Conversation</a>
+          <button id="mobile-menu-btn" type="button" class="md:hidden p-2.5 rounded-xl border border-stoneborder text-ink hover:bg-sand transition-colors" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle Menu">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path id="menu-icon-open" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+              <path id="menu-icon-close" class="hidden" stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" class="hidden md:hidden pb-5 pt-2 border-t border-stoneborder flex flex-col gap-2 text-sm font-medium text-ink-muted" aria-label="Mobile Navigation">
+        <a href="#brief" class="mobile-nav-link px-3 py-2.5 rounded-lg hover:bg-sand hover:text-forest">The Brief</a>
+        <a href="#what-i-built" class="mobile-nav-link px-3 py-2.5 rounded-lg hover:bg-sand hover:text-forest">What I Built</a>
+        <a href="#result" class="mobile-nav-link px-3 py-2.5 rounded-lg hover:bg-sand hover:text-forest">Result</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- Hero -->
+    <section class="pt-12 pb-16 sm:pt-20 sm:pb-20 border-b border-stoneborder">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <a href="/community" class="inline-flex items-center gap-2 text-sm font-medium text-forest hover:text-forest-dark mb-6">&larr; Community &amp; NFPs</a>
+
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sand border border-stoneborder text-xs sm:text-sm font-medium text-forest mb-6 ml-0 sm:ml-4">
+          <span class="w-2 h-2 rounded-full bg-terracotta"></span>
+          <span>Case Study &bull; New Website Build</span>
+        </div>
+
+        <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.4rem] font-medium tracking-tight text-ink leading-[1.12] max-w-4xl mb-6">
+          A kindness project’s website, with a searchable teacup finder and forms that do the admin.
+        </h1>
+
+        <p class="text-lg sm:text-xl text-ink-muted leading-relaxed max-w-3xl mb-10">
+          Message in a Teacup invites people to make a teacup planter with a message and gift it to a neighbour. I designed and built its website on WordPress and Elementor Pro, with a custom teacup finder, four Gravity Forms, an interactive how-to page and a recorded walkthrough so the team can run it themselves.
+        </p>
+
+        <dl class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-8 border-t border-stoneborder">
+          <div class="p-4 rounded-2xl bg-sand/60 border border-stoneborder/70">
+            <dt class="text-xs font-semibold uppercase tracking-wider text-ink-subtle mb-1">Client</dt>
+            <dd class="text-sm font-medium text-ink">Message in a Teacup, community kindness project</dd>
+          </div>
+          <div class="p-4 rounded-2xl bg-sand/60 border border-stoneborder/70">
+            <dt class="text-xs font-semibold uppercase tracking-wider text-ink-subtle mb-1">My role</dt>
+            <dd class="text-sm font-medium text-ink">Website design and build</dd>
+          </div>
+          <div class="p-4 rounded-2xl bg-sand/60 border border-stoneborder/70">
+            <dt class="text-xs font-semibold uppercase tracking-wider text-ink-subtle mb-1">Services</dt>
+            <dd class="text-sm font-medium text-ink">Custom build, forms, training</dd>
+          </div>
+          <div class="p-4 rounded-2xl bg-sand/60 border border-stoneborder/70">
+            <dt class="text-xs font-semibold uppercase tracking-wider text-ink-subtle mb-1">Stack</dt>
+            <dd class="text-sm font-medium text-ink">WordPress &bull; Elementor Pro &bull; Toolset Types &amp; Views &bull; Gravity Forms</dd>
+          </div>
+        </dl>
+
+        <p class="mt-6 text-sm text-ink-muted">
+          Graphic design by Alieca Tam.
+          <a href="https://www.messageinateacup.org/" target="_blank" rel="noopener" class="font-medium text-forest underline underline-offset-4 hover:text-forest-dark">Visit messageinateacup.org</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Brief -->
+    <section id="brief" class="py-16 sm:py-24 bg-sand/50 border-b border-stoneborder">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <p class="text-xs font-semibold uppercase tracking-widest text-terracotta mb-2">The Brief</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-ink tracking-tight mb-4">More than a brochure: a site people can take part in.</h2>
+          <p class="text-base sm:text-lg text-ink-muted leading-relaxed mb-5">
+            The project works because teacups travel: people make them, leave them on doorsteps and hope the finder gets in touch. The website had to support that whole loop, not just describe it.
+          </p>
+          <p class="text-base sm:text-lg text-ink-muted leading-relaxed">
+            Finders needed a way to report a teacup, and recipients a way to look up who made theirs. Makers needed printable tags and clear instructions. Schools and community groups needed an easy way to ask about workshops. And the team needed to add cups, photos and pages without calling a developer.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- What I built -->
+    <section id="what-i-built" class="py-16 sm:py-24 border-b border-stoneborder">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-12">
+          <p class="text-xs font-semibold uppercase tracking-widest text-terracotta mb-2">What I Built</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-ink tracking-tight">The build, task by task.</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <article class="bg-linen p-7 rounded-2xl border border-stoneborder">
+            <p class="font-mono text-[11px] uppercase tracking-wider text-terracotta mb-2">Toolset Types &amp; Views + Elementor Pro</p>
+            <h3 class="font-serif text-2xl font-medium text-ink mb-4">The Teacup Finder</h3>
+            <ul class="space-y-3 text-sm text-ink-muted">
+              <li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Custom teacup content type in Toolset Types, one entry per cup, with fields for its photo and message</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Elementor Pro templates for the teacup grid and for each individual cup page</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Search, so a recipient can find the cup they were given and who made it</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>A “found” marker on cups that have been found</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>A homepage feed of the latest teacups, linking through to the full finder</span></li>
+            </ul>
+          </article>
+
+          <article class="bg-linen p-7 rounded-2xl border border-stoneborder">
+            <p class="font-mono text-[11px] uppercase tracking-wider text-terracotta mb-2">Gravity Forms</p>
+            <h3 class="font-serif text-2xl font-medium text-ink mb-4">Four forms, four jobs</h3>
+            <ul class="space-y-3 text-sm text-ink-muted">
+              <li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span><strong class="text-ink">Found a teacup:</strong> finders submit it when they find one</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span><strong class="text-ink">Teacup tags:</strong> a sign-up that unlocks printable tags to download</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span><strong class="text-ink">Christmas e-card:</strong> a virtual card people can send using a form</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span><strong class="text-ink">Workshop enquiries:</strong> an expression-of-interest form for workplaces, schools and community groups</span></li>
+            </ul>
+          </article>
+
+          <article class="bg-linen p-7 rounded-2xl border border-stoneborder">
+            <p class="font-mono text-[11px] uppercase tracking-wider text-terracotta mb-2">Elementor Pro + handover</p>
+            <h3 class="font-serif text-2xl font-medium text-ink mb-4">Pages, interactivity &amp; training</h3>
+            <ul class="space-y-3 text-sm text-ink-muted">
+              <li class="flex items-start gap-2.5"><span class="text-terracotta font-bold mt-0.5">&#10003;</span><span>Designed and built the site structure and pages: Home, Workshops, Mental Health &amp; Well Being, Our Impact, Teacup Finder and Contact</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-terracotta font-bold mt-0.5">&#10003;</span><span>Used Elementor Pro hotspots on the “Make your own cup to gift” page, so each part of the how-to illustration explains itself</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-terracotta font-bold mt-0.5">&#10003;</span><span>Recorded a screen walkthrough showing how to add teacup entries, post photos and content, and update pages</span></li>
+            </ul>
+          </article>
+        </div>
+        <div class="mt-16 mb-8 max-w-3xl"><p class="text-xs font-semibold uppercase tracking-widest text-terracotta mb-2">The Full Task List</p><h2 class="font-serif text-3xl sm:text-4xl font-medium text-ink tracking-tight">Everything around the build, too.</h2></div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-start"><article class="bg-linen p-7 rounded-2xl border border-stoneborder"><h3 class="font-serif text-2xl font-medium text-ink mb-5">1. New website build</h3><h4 class="text-xs font-semibold uppercase tracking-wider text-ink-subtle mb-3">Design &amp; content</h4><ul class="space-y-2 text-sm text-ink-muted mb-5"><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Homepage layout and design</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Simplified navigation and menu structure</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Consistent branding (logo, colours, fonts) across the site</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Mobile-responsive layouts</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Clear calls to action (start a group, join a group, contact)</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Photography and image optimisation</span></li></ul><h4 class="text-xs font-semibold uppercase tracking-wider text-ink-subtle mb-3">Elementor &amp; editing</h4><ul class="space-y-2 text-sm text-ink-muted mb-5"><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Pages built in Elementor Pro</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Reusable templates, global colours and fonts, and saved sections</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Header and footer</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Handover notes and a recorded training walkthrough for the team</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Restrictions so editors can’t break the layout</span></li></ul><h4 class="text-xs font-semibold uppercase tracking-wider text-ink-subtle mb-3">Backend &amp; performance</h4><ul class="space-y-2 text-sm text-ink-muted mb-5"><li class="flex items-start gap-2.5"><span class="text-terracotta font-bold mt-0.5">&#10003;</span><span>Removed unused or outdated plugins and themes</span></li><li class="flex items-start gap-2.5"><span class="text-terracotta font-bold mt-0.5">&#10003;</span><span>Updated WordPress core, plugins and theme</span></li><li class="flex items-start gap-2.5"><span class="text-terracotta font-bold mt-0.5">&#10003;</span><span>Deleted old or duplicate content, media and drafts</span></li><li class="flex items-start gap-2.5"><span class="text-terracotta font-bold mt-0.5">&#10003;</span><span>Cleaned up users and permissions</span></li><li class="flex items-start gap-2.5"><span class="text-terracotta font-bold mt-0.5">&#10003;</span><span>Speed improvements (caching, image compression)</span></li><li class="flex items-start gap-2.5"><span class="text-terracotta font-bold mt-0.5">&#10003;</span><span>Security hardening (security plugin, backups, login protection)</span></li><li class="flex items-start gap-2.5"><span class="text-terracotta font-bold mt-0.5">&#10003;</span><span>Automated backups</span></li><li class="flex items-start gap-2.5"><span class="text-terracotta font-bold mt-0.5">&#10003;</span><span>SEO basics (page titles, meta descriptions, sitemap, redirects for old URLs)</span></li><li class="flex items-start gap-2.5"><span class="text-terracotta font-bold mt-0.5">&#10003;</span><span>Fixed broken links and errors</span></li><li class="flex items-start gap-2.5"><span class="text-terracotta font-bold mt-0.5">&#10003;</span><span>Migration, hosting and domain changes</span></li><li class="flex items-start gap-2.5"><span class="text-terracotta font-bold mt-0.5">&#10003;</span><span>SSL/HTTPS fixes</span></li><li class="flex items-start gap-2.5"><span class="text-terracotta font-bold mt-0.5">&#10003;</span><span>Analytics set up (Google Analytics or similar)</span></li></ul></article><div class="space-y-6"><article class="bg-linen p-7 rounded-2xl border border-stoneborder"><h3 class="font-serif text-2xl font-medium text-ink mb-5">2. Information management &amp; promotions</h3><ul class="space-y-2 text-sm text-ink-muted mb-5"><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Contact forms connected to email or a CRM</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Email marketing setup (Mailchimp or similar), with newsletter signup on the site</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>CRM or database setup for managing members and groups</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Shared file storage and document organisation (Google Drive, Dropbox)</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Email addresses or Google Workspace set up for the team</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Social media links or feeds integrated into the site</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Event listing or registration tools</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Recommendations on tools and processes (documented or verbal)</span></li></ul></article><article class="bg-linen p-7 rounded-2xl border border-stoneborder"><h3 class="font-serif text-2xl font-medium text-ink mb-5">3. Streamline &amp; automate</h3><ul class="space-y-2 text-sm text-ink-muted mb-5"><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Automated form notifications and confirmations</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Signup forms feeding automatically into a mailing list</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Automated welcome emails</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Zapier or similar connections between tools</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Reduced manual data entry and duplicate admin</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Templates for common tasks (newsletters, announcements)</span></li></ul></article><article class="bg-linen p-7 rounded-2xl border border-stoneborder"><h3 class="font-serif text-2xl font-medium text-ink mb-5">4. Troubleshooting &amp; support</h3><ul class="space-y-2 text-sm text-ink-muted mb-5"><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Fixed a site outage or error</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Cleaned up a hacked or infected site</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Recovered from a bad update or restored a backup</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Solved email delivery problems</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Fixed form and plugin conflicts</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Helped team members with computer, login or access problems</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Ongoing support as questions came up</span></li></ul></article><article class="bg-linen p-7 rounded-2xl border border-stoneborder"><h3 class="font-serif text-2xl font-medium text-ink mb-5">Extras</h3><ul class="space-y-2 text-sm text-ink-muted mb-5"><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Domain or hosting management</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Staff or volunteer training</span></li><li class="flex items-start gap-2.5"><span class="text-forest font-bold mt-0.5">&#10003;</span><span>Documentation (how-to guides, admin logins list)</span></li></ul></article></div></div>
+      </div>
+    </section>
+
+    <!-- Result -->
+    <section id="result" class="py-16 sm:py-24 bg-sand/60 border-b border-stoneborder">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <p class="text-xs font-semibold uppercase tracking-widest text-terracotta mb-2">The Result</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-ink tracking-tight mb-4">A site that closes the loop, and a team that can keep it going.</h2>
+          <p class="text-base sm:text-lg text-ink-muted leading-relaxed">
+            Message in a Teacup now has a website where teacups are logged, found and looked up, where makers can download what they need, and where workshop enquiries arrive through a form. With the recorded walkthrough, the team can add new cups and content themselves.
+          </p>
+        </div>
+
+        <div class="mt-12 bg-forest-tint border border-forest/25 rounded-2xl p-7 sm:p-9 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+          <div class="max-w-xl">
+            <h3 class="font-serif text-2xl font-medium text-ink mb-2">Have a project that needs more than a brochure site?</h3>
+            <p class="text-sm text-ink-muted leading-relaxed">I build custom directories, forms and editing setups for Australian non-profits, co-ops and community groups, then show your team how to run them.</p>
+          </div>
+          <a href="https://www.gracevillarino.com/#enquire" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-forest text-linen font-medium text-base hover:bg-forest-dark transition-colors shadow-sm shrink-0">Start a Conversation</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-sand border-t border-stoneborder py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-stoneborder">
+        <div>
+          <a href="index.html" class="inline-flex flex-col focus:outline-none">
+            <span class="font-fraunces font-semibold text-xl tracking-[-0.015em] text-ink">Grace Villarino</span>
+            <span class="font-sans font-semibold text-[10px] uppercase tracking-[0.12em] text-terracotta mt-0.5">Digital Stewardship for Community &amp; Purpose</span>
+          </a>
+          <p class="text-xs text-ink-muted mt-2.5 max-w-sm leading-relaxed">Reliable, low-maintenance websites, technical care, and plain-English volunteer guides for Australian non-profits, co-ops, and community organisations.</p>
+        </div>
+        <div class="flex flex-wrap gap-x-7 gap-y-3 text-xs sm:text-sm font-medium text-ink-muted">
+          <a href="index.html" class="hover:text-forest transition-colors">Home</a>
+          <a href="/community" class="text-forest font-semibold transition-colors">Community &amp; NFPs</a>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-ink-subtle">
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+          <span>&copy; 2026 Grace Villarino</span>
+          <span>&bull;</span>
+          <span class="font-mono">ABN 23 627 351 943</span>
+          <span>&bull;</span>
+          <span>Adelaide, South Australia (<span class="font-mono">ACST/ACDT</span>)</span>
+        </div>
+        <span class="font-mono text-[11px]">Built light for the web &bull; Zero tracking scripts</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('menu-icon-open');
+    const iconClose = document.getElementById('menu-icon-close');
+    function setMenu(open) {
+      menu.classList.toggle('hidden', !open);
+      iconOpen.classList.toggle('hidden', open);
+      iconClose.classList.toggle('hidden', !open);
+      btn.setAttribute('aria-expanded', String(open));
+    }
+    if (btn && menu) {
+      btn.addEventListener('click', () => setMenu(menu.classList.contains('hidden')));
+      document.querySelectorAll('.mobile-nav-link').forEach((l) => l.addEventListener('click', () => setMenu(false)));
+    }
+  </script>
+</body>
+</html>
