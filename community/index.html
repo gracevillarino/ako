@@ -117,8 +117,23 @@
           <a href="/#enquire" class="inline-flex items-center justify-center px-4 py-2.5 sm:px-5 rounded-xl bg-forest text-linen text-sm font-medium hover:bg-forest-dark transition-colors shadow-sm">
             Start a Conversation
           </a>
+          <button id="mobile-menu-btn" type="button" class="md:hidden p-2.5 rounded-xl border border-stoneborder text-ink hover:bg-sand transition-colors" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle Menu">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path id="menu-icon-open" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+              <path id="menu-icon-close" class="hidden" stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
         </div>
       </div>
+
+      <!-- Mobile Dropdown Navigation -->
+      <nav id="mobile-menu" class="hidden md:hidden pb-5 pt-2 border-t border-stoneborder flex flex-col gap-2 text-sm font-medium text-ink-muted" aria-label="Mobile Navigation">
+        <a href="/#who-its-for" class="mobile-nav-link px-3 py-2.5 rounded-lg hover:bg-sand hover:text-forest">Who It’s For</a>
+        <a href="/#packages" class="mobile-nav-link px-3 py-2.5 rounded-lg hover:bg-sand hover:text-forest">Packages</a>
+        <a href="/#on-call" class="mobile-nav-link px-3 py-2.5 rounded-lg hover:bg-sand hover:text-forest">On-Call Options</a>
+        <a href="/community/" class="mobile-nav-link px-3 py-2.5 rounded-lg bg-sand/70 text-forest font-semibold">Case Studies</a>
+        <a href="/#faq" class="mobile-nav-link px-3 py-2.5 rounded-lg hover:bg-sand hover:text-forest">FAQ</a>
+      </nav>
     </div>
   </header>
 
@@ -276,5 +291,22 @@
     </div>
   </footer>
 
+  <script>
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIconOpen = document.getElementById('menu-icon-open');
+    const menuIconClose = document.getElementById('menu-icon-close');
+
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.toggle('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+        if (menuIconOpen && menuIconClose) {
+          menuIconOpen.classList.toggle('hidden', !isHidden);
+          menuIconClose.classList.toggle('hidden', isHidden);
+        }
+      });
+    }
+  </script>
 </body>
 </html>
